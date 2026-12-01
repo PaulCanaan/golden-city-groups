@@ -97,29 +97,29 @@ Every track is a City Group, one of GCC's featured groups, under Paul's December
   - Are there materials, costs, sales, or support raising? Selling and fundraising need Russ's permission (Policy 8, DEC-078).
   - Does the partner ministry supply curriculum or teaching? It goes through ministry review (DEC-084), and new doctrinal claims go to Russ (DEC-021).
 
-### Track C — Men's Group (Recovery-Type)
+### Track C — Men's Care Group
 
 - **Partner ministry:** the prospective leader runs a men's mental health ministry of their own. The same partnership and alignment questions as Track B apply.
-- **Recovery-type group (Paul, December 1, 2026):** because of its mental health focus, this group is treated as a recovery group. Every question and check in [[#Track D — Recovery Group|Track D]] applies to it as well, including Russ's decisions on oversight, curriculum, and safeguards.
+- **Care Group (Paul, December 1, 2026):** because of its mental health focus, this group is a Care Group. Every question and check in [[#Track D — Recovery Care Group|Track D]] applies to it as well, including Russ's decisions on oversight, curriculum, and safeguards.
 - **Form:** a City Group with the Men feature. Features describe a group and do not restrict who joins (DEC-052).
 - **Checks:**
   - Coordinate with Men's Collective, which Russ co-leads, so the two groups strengthen each other. Men's Collective is intended to mature into a broader Men's Ministry ([[03 Groups/Collectives/Men's Collective|Men's Collective]]).
   - The partner ministry's material goes through DEC-084 review, and outside teachers need Paul's okay (Agreement, Group Boundaries).
 
-### Track D — Recovery Group
+### Track D — Recovery Care Group
 
 This track needs the most care and probably the longest runway. Its questions and checks also apply to Track C.
 
-**Recovery Group Guide.** Paul has asked for a Recovery Group Guide for the Groups resources library, now in development. Once it is approved, both recovery-type groups follow it, and their leaders acknowledge it alongside the City Group Guide. Until then, the checks below stand.
+**Care Groups and the Care Group Guide.** Paul named groups that serve recovery, mental health, and similar needs **Care Groups** on December 1, 2026. They remain City Groups. Paul has asked for a Care Group Guide for the Groups resources library, now in development. Once it is approved, both Care Groups follow it, and their leaders acknowledge it alongside the City Group Guide. Until then, the checks below stand.
 
 - **Form:** a City Group. Freedom Groups remain future planning only (DEC-036), and the Fall 2027 Freedom Class pilot is a separate, approved leader pilot (DEC-088). Keep this group distinct from both.
 - **Questions for Russ:**
   - Who provides pastoral oversight, and who is the escalation contact?
   - What curriculum would it use? An established recovery program may need permission to use and doctrinal review (DEC-021).
 - **Checks before any launch:**
-  - **Confidentiality.** Leaders cannot promise absolute confidentiality (DEC-028). A recovery group needs an approved statement that members hear at the start.
+  - **Confidentiality.** Leaders cannot promise absolute confidentiality (DEC-028). A Care Group needs an approved statement that members hear at the start.
   - **Safeguards.** Vulnerable-people safeguards apply (DEC-028; Agreement). Several BWR-041 items bear directly on this group: suicide-risk training, a referral list, the vulnerable-adult resource, and the pastoral approach in abuse situations.
-  - **Participant privacy.** Joining a recovery group discloses something about the person. Decide how the listing, Church Center roster visibility, and group chat protect members.
+  - **Participant privacy.** Joining a Care Group discloses something about the person. Decide how the listing, Church Center roster visibility, and group chat protect members.
   - **Venue.** A church or neutral venue may suit better than a private home.
   - **Alcohol.** Policy 14 already guards members in recovery at social events (DEC-077).
 - **In the conversation:** discuss the vision, structure, support, and boundaries the leader pictures. Do not ask about the leader's own history beyond what they choose to share. The conversation is not counseling, and nothing personal is recorded here ([[07 Operations/Workflows/Leader Conversation Guide|Leader Conversation Guide]]).
@@ -178,8 +178,8 @@ Choose from the Core Question Set, especially items 2, 5, 6, 7, 8, and 10. Add t
 | All | What would you hope someone experiences in this group after one semester? How would prayer and Scripture be part of it? Who might co-lead with you? |
 | Lifting Club | Where and when do you picture meeting? How would someone who has never lifted feel welcome? |
 | Letter Writing Club | How do you see your ministry and a GCC group relating? Who would the letters go to? What would a gathering look like? |
-| Men's Group | How do you see your ministry and a GCC City Group relating? What would men do together, and what material would you use? Use the Recovery Group prompts too. |
-| Recovery Group | What structure, material, and support do you picture? How would you handle a moment that needs a pastor or professional? What would you want members to hear about confidentiality? |
+| Men's Group | How do you see your ministry and a GCC City Group relating? What would men do together, and what material would you use? Use the Care Group prompts too. |
+| Recovery Care Group | What structure, material, and support do you picture? How would you handle a moment that needs a pastor or professional? What would you want members to hear about confidentiality? |
 | Women's or Young Adults Group | Which group are you most drawn to lead, and why? Who do you picture it serving? How would it relate to Women's Collective or the existing Young Adults City Group? |
 | Prayer Team | What would the group pray for, and when? How would prayer requests be kept safe? |
 
@@ -206,14 +206,14 @@ Update at each biweekly review. Use the readiness vocabulary from the [[00 Dashb
 |---|---|---|---|---|---|---|---|
 | A — Lifting Club | Not Started | Not Applicable | Not Started | Not Started | Not Started | Not Started | Not Started |
 | B — Letter Writing Club | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started |
-| C — Men's Group (recovery-type) | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started |
-| D — Recovery Group | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started |
+| C — Men's Care Group | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started |
+| D — Recovery Care Group | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started |
 | E — Women's or Young Adults Group | Not Started | Not Applicable | Not Started | Not Started | Not Started | Not Started | Not Started |
 | F — GCC Prayer Team | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started |
 
 ## Approval Status
 
-**Draft.** Paul placed all six groups under City Groups on December 1. Russ's decisions are still needed on oversight, curriculum, and safeguards for both recovery-type groups (Tracks C and D), on partner-ministry alignment, and on each offering's final disposition. Paul's operational choices are Questions 1–4. When direction is given, record it through the [[07 Operations/Workflows/Decision Recording Workflow|Decision Recording Workflow]] and update this plan. BWR-049 carries the work.
+**Draft.** Paul placed all six groups under City Groups on December 1. Russ's decisions are still needed on oversight, curriculum, and safeguards for both Care Groups (Tracks C and D), on partner-ministry alignment, and on each offering's final disposition. Paul's operational choices are Questions 1–4. When direction is given, record it through the [[07 Operations/Workflows/Decision Recording Workflow|Decision Recording Workflow]] and update this plan. BWR-049 carries the work.
 
 ## Connections
 
