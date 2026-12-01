@@ -99,7 +99,9 @@ Breakout tables are optional, depending on attendance. Reading and transitions f
 | G03 / Women | [[06 Resources/Curriculum Development/03 Develop Content/Collectives Galatians/Session 3/Womens Galatians G03 2026-11-10 Handout\|Women's Galatians 3 handout]] | November 10, 2026; v1.0 | **Final.** Approved and released with the Men's edition, November 1, 2026 |
 | G04 / Men | [[06 Resources/Curriculum Development/03 Develop Content/Collectives Galatians/Session 4/Mens Galatians G04 2026-11-17 Handout\|Men's Galatians 4 handout]] | November 17, 2026; v1.0 | **Final.** Approved by Paul November 14, 2026; print PDF alongside |
 | G04 / Women | [[06 Resources/Curriculum Development/03 Develop Content/Collectives Galatians/Session 4/Womens Galatians G04 2026-12-01 Handout\|Women's Galatians 4 handout]] | Dated December 1, 2026; v1.0 | **Final.** Approved by Paul November 14, 2026; print PDF alongside. Rescheduled from November 24: the Women's Collective skipped the week of November 23 (Paul, November 20) and meets for this session on December 1, 2026 (Paul, December 1) |
-| G05–G06 | Not yet drafted | — | Draft each from the chapter when Paul is ready; dates not yet set |
+| G05 / Men | [[06 Resources/Curriculum Development/03 Develop Content/Collectives Galatians/Session 5/Mens Galatians G05 2026-12-08 Handout\|Men's Galatians 5 handout]] | December 8, 2026; v1.0 | **Final.** Approved by Paul December 1, 2026; published to the resources library |
+| G05 / Women | Drafted November 23, 2026 | — | Draft awaiting Paul's review; date not yet set |
+| G06 | Not yet drafted | — | Draft from the chapter when Paul is ready; date not yet set |
 
 Each source has a PDF candidate beside it in phase 03, rendered with `scripts/collective_handout.py` and checked at two letter-size pages. Teaching notes for the shorter teaching parts (DEC-085) are not yet written for the six-session plan.
 
