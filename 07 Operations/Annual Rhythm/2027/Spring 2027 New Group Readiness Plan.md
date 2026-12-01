@@ -9,6 +9,7 @@ From [[07 Operations/Annual Rhythm/2027/Spring 2027|Spring 2027]] and [[07 Opera
 What this plan is and is not:
 
 - **Confirmed** dates and requirements are cited to their decision or workflow.
+- **Paul's direction, December 1, 2026:** all six new groups are City Groups. Each uses the City Group Profile form, the [[07 Operations/Workflows/Group Launch Readiness|Group Launch Readiness]] workflow, and the City Group Guide acknowledgement (DEC-092). This rests on Paul's ministry design responsibility (DEC-021) and follows his September 29 clarification placing activity-based and young adults expressions under City Groups (DEC-052). Record it through the [[07 Operations/Workflows/Decision Recording Workflow|Decision Recording Workflow]] at the December 7 review.
 - Items marked *(Suggestion)* are planning proposals with no decision behind them.
 - **Questions** are for Paul, or for Russ where his authority applies. The plan does not answer them.
 - Interest, a conversation, a row on a dashboard, or a Planning Center record does not appoint anyone or make an offering ready. Russ or his designated pastor gives final readiness approval (DEC-021) and primary appointments (DEC-027).
@@ -70,11 +71,11 @@ January's 21 days of prayer and fasting fall inside this window (DEC-080). Confi
 
 ## Group Tracks
 
-Each track lists the likely path, questions to settle, and checks particular to it. Branch placement is a question in every case. Where a placement needs Russ, it says so.
+Every track is a City Group under Paul's December 1 direction. Each lists the questions to settle and the checks particular to it. Where a question needs Russ, it says so.
 
 ### Track A — Lifting Club
 
-- **Likely path:** an activity-based City Group, like Run Club (DEC-052 clarification; DEC-065). It would use the City Group Profile form and the full [[07 Operations/Workflows/Group Launch Readiness|Group Launch Readiness]] workflow.
+- **Form:** an activity-based City Group, like Run Club (DEC-065).
 - **Questions:**
   - Where would it meet? A gym or other business may carry membership costs or access limits that keep some people from joining.
   - Is it open to all, or men or women only? Features describe a group and do not restrict who joins (DEC-052).
@@ -86,7 +87,7 @@ Each track lists the likely path, questions to settle, and checks particular to 
 
 ### Track B — Letter Writing Club
 
-- **Likely path:** an activity-based City Group, or a serving expression. This depends on what the group would do.
+- **Form:** an activity-based City Group.
 - **Partner ministry:** the prospective leader runs a letter-writing ministry of their own. *(Suggestion)* Hold a partnership and alignment conversation before the group is built.
 - **Questions:**
   - Is this a GCC group the partner ministry supports, or the partner ministry hosted at GCC? Groups Ministry must not develop an identity that competes with the church's ([[01 Governance/Ministry Context#Church Alignment|Church Alignment]]).
@@ -98,17 +99,17 @@ Each track lists the likely path, questions to settle, and checks particular to 
 ### Track C — Men's Group
 
 - **Partner ministry:** the prospective leader runs a men's ministry of their own. The same partnership and alignment questions as Track B apply.
-- **Relationship to Men's Collective:** Men's Collective is intended to mature into a broader Men's Ministry ([[01 Governance/Ministry Model|Ministry Model]]; [[03 Groups/Collectives/Men's Collective|Men's Collective]]).
-- **Question for Paul and Russ:** what should this group be? Possibilities include a City Group with the Men feature, a second Men's Collective, a first step toward Men's Ministry, or a partner-ministry program that GCC men are pointed to. The choice changes the leader guide, the profile route, and who approves the curriculum. Russ co-leads Men's Collective, so his view matters here.
-- **Checks:** the partner ministry's curriculum goes through DEC-084 review, and outside teachers need Paul's okay (Agreement, Group Boundaries).
+- **Form:** a City Group with the Men feature. Features describe a group and do not restrict who joins (DEC-052).
+- **Checks:**
+  - Coordinate with Men's Collective, which Russ co-leads, so the two groups strengthen each other. Men's Collective is intended to mature into a broader Men's Ministry ([[03 Groups/Collectives/Men's Collective|Men's Collective]]).
+  - The partner ministry's material goes through DEC-084 review, and outside teachers need Paul's okay (Agreement, Group Boundaries).
 
 ### Track D — Recovery Group
 
 This track needs the most care and probably the longest runway.
 
-- **What exists now:** Freedom Groups are future planning only and are not approved (DEC-036). The Fall 2027 Freedom Class pilot for current group leaders is approved (DEC-088). No recovery ministry is approved.
+- **Form:** a City Group. Freedom Groups remain future planning only (DEC-036), and the Fall 2027 Freedom Class pilot is a separate, approved leader pilot (DEC-088). Keep this group distinct from both.
 - **Questions for Russ:**
-  - Does GCC want a recovery group within Groups Ministry, a separate care ministry under pastoral oversight, or to wait for the Freedom pathway?
   - Who provides pastoral oversight, and who is the escalation contact?
   - What curriculum would it use? An established recovery program may need permission to use and doctrinal review (DEC-021).
 - **Checks before any launch:**
@@ -126,24 +127,22 @@ This track is open. Paul reported on December 1 that the prospective leader may 
 
 **If a young adults group:**
 
-- **Likely path:** a Young Adults City Group under City Groups (DEC-052 clarification; DEC-065), using the City Group Profile form.
+- **Form:** a Young Adults City Group (DEC-052 clarification; DEC-065).
 - **Relationship to the Westminster Young Adults City Group:** a Young Adults City Group already exists, led under DEC-068, and its spring disposition is pending. Would a second group serve a different area or life stage, or share the work?
 - **Check:** if the group would include anyone under 18, the DEC-028 safeguards for minors apply first. A Youth City Group remains deferred (DEC-022).
 
 **If a women's group:**
 
-- **Relationship to Women's Collective:** Women's Collective already has strong interest ([[07 Operations/Workflows/Group Launch Readiness#Capacity|Capacity]]) and is intended to mature into a broader Women's Ministry ([[03 Groups/Collectives/Women's Collective|Women's Collective]]).
-- **Question for Paul and Russ:** what should this group be? Possibilities include a City Group with the Women feature, a second Women's Collective that absorbs demand, or a first step toward Women's Ministry. The answer decides which guide the leader acknowledges (DEC-092) and whether the City Group Profile form applies.
-- **Check:** coordinate with the current Women's Collective co-leaders so the two groups strengthen each other rather than compete.
+- **Form:** a City Group with the Women feature.
+- **Check:** coordinate with the Women's Collective co-leaders so the two groups strengthen each other. Women's Collective already has strong interest ([[07 Operations/Workflows/Group Launch Readiness#Capacity|Capacity]]), so this group may also welcome women it cannot hold.
 
 ### Track F — GCC Prayer Team
 
-- **Branch fit is unclear.** A prayer team may be a serving team rather than a group. GCC's Sunday Team already lists a prayer team among its serving roles ([[10 Templates/Communication/New to Golden City Welcome|New to Golden City Welcome]]). Detailed prayer-ministry practices also still need pastoral approval and training ([[07 Operations/Workflows/Prayer|Prayer in Groups]]).
-- **Questions for Russ:**
-  - Is this a Groups offering, part of the Sunday Team, or a church-wide prayer ministry?
-  - Who owns it?
-  - Does it pray for the church privately, pray with people on Sundays, or pray for groups and leaders?
-- **Checks:** prayer requests handled within approved confidentiality and escalation boundaries ([[06 Resources/Group Life/Prayer Requests|Prayer Requests]]; DEC-028). If it sits outside Groups Ministry, hand it to its owner and close this track.
+- **Form:** a City Group gathered around prayer.
+- **Questions:**
+  - What will the group pray for: the church, its groups and leaders, the city?
+  - GCC's Sunday Team already has a prayer team among its serving roles ([[10 Templates/Communication/New to Golden City Welcome|New to Golden City Welcome]]). *(Suggestion)* Choose a name and description that keep the two distinct.
+- **Checks:** detailed prayer-ministry practices still need pastoral approval and training ([[07 Operations/Workflows/Prayer|Prayer in Groups]]). Handle prayer requests within approved confidentiality and escalation boundaries ([[06 Resources/Group Life/Prayer Requests|Prayer Requests]]; DEC-028).
 
 ### Returning — Run Club
 
@@ -175,10 +174,10 @@ Choose from the Core Question Set, especially items 2, 5, 6, 7, 8, and 10. Add t
 | All | What would you hope someone experiences in this group after one semester? How would prayer and Scripture be part of it? Who might co-lead with you? |
 | Lifting Club | Where and when do you picture meeting? How would someone who has never lifted feel welcome? |
 | Letter Writing Club | How do you see your ministry and a GCC group relating? Who would the letters go to? What would a gathering look like? |
-| Men's Group | How do you see your ministry and GCC's Men's Collective relating? What would men do together, and what material would you use? |
+| Men's Group | How do you see your ministry and a GCC City Group relating? What would men do together, and what material would you use? |
 | Recovery Group | What structure, material, and support do you picture? How would you handle a moment that needs a pastor or professional? What would you want members to hear about confidentiality? |
 | Women's or Young Adults Group | Which group are you most drawn to lead, and why? Who do you picture it serving? How would it relate to Women's Collective or the existing Young Adults City Group? |
-| Prayer Team | What would the team pray for, and when? How would prayer requests be kept safe? |
+| Prayer Team | What would the group pray for, and when? How would prayer requests be kept safe? |
 
 ### After the conversation
 
@@ -199,7 +198,7 @@ Update at each biweekly review. Use the readiness vocabulary from the [[00 Dashb
 
 ### Offering gates
 
-| Track | Concept and branch fit | Partnership or oversight | Safeguards | Planning Center build and path test | Russ disposition | Listed | First gathering |
+| Track | Group concept | Partnership or oversight | Safeguards | Planning Center build and path test | Russ disposition | Listed | First gathering |
 |---|---|---|---|---|---|---|---|
 | A — Lifting Club | Not Started | Not Applicable | Not Started | Not Started | Not Started | Not Started | Not Started |
 | B — Letter Writing Club | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started | Not Started |
@@ -210,7 +209,7 @@ Update at each biweekly review. Use the readiness vocabulary from the [[00 Dashb
 
 ## Approval Status
 
-**Draft.** Russ's decisions are needed on branch placement where the tracks say so, on recovery-group oversight and safeguards, on partner-ministry alignment, and on each offering's final disposition. Paul's operational choices are Questions 1–4. When direction is given, record it through the [[07 Operations/Workflows/Decision Recording Workflow|Decision Recording Workflow]] and update this plan. BWR-049 carries the work.
+**Draft.** Paul placed all six groups under City Groups on December 1. Russ's decisions are still needed on recovery-group oversight, curriculum, and safeguards, on partner-ministry alignment, and on each offering's final disposition. Paul's operational choices are Questions 1–4. When direction is given, record it through the [[07 Operations/Workflows/Decision Recording Workflow|Decision Recording Workflow]] and update this plan. BWR-049 carries the work.
 
 ## Connections
 

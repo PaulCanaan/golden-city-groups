@@ -43,7 +43,7 @@ Use [[07 Operations/Workflows/Semester Planning|Semester Planning]] for the seas
 
 ## Offering Readiness
 
-Use one row per offering from first consideration through final disposition. The first rows are fall offerings awaiting a spring disposition. The prospective rows come from the [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan|Spring 2027 New Group Readiness Plan]]; none has a confirmed leader. Confirm each accountable owner and next milestone. Link evidence, including the final pastoral decision when required, before marking a row Ready. Keep names of applicants or participants, home addresses, screening records, and pastoral or safeguarding details in the approved restricted system.
+Use one row per offering from first consideration through final disposition. The first rows are fall offerings awaiting a spring disposition. The prospective rows are City Groups under Paul's December 1 direction and come from the [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan|Spring 2027 New Group Readiness Plan]]; none has a confirmed leader. Confirm each accountable owner and next milestone. Link evidence, including the final pastoral decision when required, before marking a row Ready. Keep names of applicants or participants, home addresses, screening records, and pastoral or safeguarding details in the approved restricted system.
 
 | Offering | Owner | Status | Open gate and next action | Evidence or approval |
 |---|---|---|---|---|
@@ -58,10 +58,10 @@ Use one row per offering from first consideration through final disposition. The
 | Planted. Bible Study | Paul for handoff | Pending disposition | Confirm the fall outcome and spring disposition. Planted recurs in fall. | [[07 Operations/Annual Rhythm/2027/Spring 2027#Fall-to-spring handoff\|Fall-to-spring handoff]] |
 | Prospective Lifting Club | Paul | Not Started | Hold the first Group Leader Conversation; confirm venue and activity safeguards. | [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan#Track A — Lifting Club\|Track A]] |
 | Prospective Letter Writing Club | Paul | Not Started | Hold the first conversation and a partnership and alignment conversation. | [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan#Track B — Letter Writing Club\|Track B]] |
-| Prospective men's group | Paul | Not Started | Hold the first conversation; settle its relationship to Men's Collective with Russ. | [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan#Track C — Men's Group\|Track C]] |
+| Prospective men's group | Paul | Not Started | Hold the first conversation and a partnership and alignment conversation. | [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan#Track C — Men's Group\|Track C]] |
 | Prospective recovery group | Paul | Not Started | Settle oversight, confidentiality, and BWR-041 safeguards with Russ before any launch date. | [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan#Track D — Recovery Group\|Track D]] |
 | Prospective women's or young adults group | Paul | Not Started | Hold the first conversation; the leader's preference sets the group type. | [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan#Track E — Women's Group or Young Adults Group\|Track E]] |
-| Prospective GCC Prayer Team | Paul | Not Started | Confirm with Russ whether it belongs to Groups Ministry or another serving team. | [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan#Track F — GCC Prayer Team\|Track F]] |
+| Prospective GCC Prayer Team | Paul | Not Started | Hold the first conversation; confirm prayer practices with Russ. | [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan#Track F — GCC Prayer Team\|Track F]] |
 
 | Status | Use when |
 |---|---|
