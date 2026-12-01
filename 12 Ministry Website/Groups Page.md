@@ -33,7 +33,7 @@ Listed under **Not Linked** in Squarespace and reached from the overview. Catego
 | Erie City Group | Troy & Kate Wojick | Weekly, Wednesdays 6:00–8:00pm | October 7 | Erie (Erie Parkway & Briggs) |
 | Thornton City Group | Conner & Rachel O'Brien | Every other Friday, 6:00–8:00pm | October 16 | Thornton (128th & Colorado) |
 | Westminster City Group (Young Adults City Group) | Bobby Pascale & Dominique Simon | Weekly, Tuesdays 7:00–8:30pm | October 20 | Westminster (100th & Simms) |
-| Run Club | Jeremy & Glenys Parker | Weekly, Saturdays 7:00–9:00am | November 7 | Broomfield (McKay Lake Trail) |
+| Run Club *(paused; card marked "Relaunching in Spring 2027," DEC-094)* | Jeremy & Glenys Parker | Weekly, Saturdays 7:00–9:00am | November 7 | Broomfield (McKay Lake Trail) |
 | Men's Collective | Russ Daly & Conner O'Brien | Every other Tuesday, 6:30pm | October 6 | Broomfield (144th & Zuni) |
 | Women's Collective | Miranda Daly & Niki Pike | Every other Tuesday, 6:30pm | October 13 | Broomfield (144th & Zuni) |
 | Planted. Bible Study | Paul Zhang | Weekly, Mondays 6:30–8:00pm; 12 weeks | October 12 | Broomfield (120th & Interlocken) |
@@ -41,6 +41,13 @@ Listed under **Not Linked** in Squarespace and reached from the overview. Catego
 Every **Join Group** button links to that group's own Church Center page: the four co-ed City Groups under the *City Group Co-ed* group type, the young adults group under *City Group Young Adult*, Run Club under *Unique*, and the Collectives and Planted under their existing types. Descriptions are written by each group's leaders; Run Club notes it is co-ed, ages 18 and up. No card links to the contact page, and no street address appears.
 
 ## Direction and Changes
+
+- **December 1, 2026:** Run Club is paused until spring ([[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094]]). A read of `/groups/fall2026` that day still showed the Run Club card under **City Groups · Fall 2026**, "Beginning November 7," with **Join Group** linking to its Church Center page, and Church Center listed the group publicly. Paul directed that the card stay up, marked "Relaunching in Spring 2027," rather than be deleted. The Squarespace and Planning Center edits are Paul's (BWR-048). Paused card text:
+  - **First paragraph:** Jeremy & Glenys Parker · Relaunching in Spring 2027
+  - **Group details, schedule lines:** "Taking a winter break · Relaunching in Spring 2027" replaces "Beginning November 7"; the Saturday rhythm, meeting area, and "Co-ed · Ages 18 and up" stay.
+  - **Description, added sentence:** "Run Club is taking a winter break and will be back in spring 2027. Check back here for the relaunch date."
+  - **Button:** label "Relaunching Spring 2027"; link unchanged. With the Church Center group set to Direct link only and enrollment closed, the link shows the closed message instead of a join request.
+  The original card text is in [[07 Operations/Annual Rhythm/2026/Fall 2026 Group Profile Cards#6. Run Club|Fall 2026 Group Profile Cards]] for the relaunch.
 
 - **October 1 implementation, scope clarified October 22:** Paul reported Russ’s confirmation of the branch-purpose and Belonging, Beholding, Becoming language, while deferring that introduction on the Groups overview. Paul clarified October 22 that the formation line should not be put on that page prematurely; this was not a blanket ban on public use. Leadership training is ministry resources and may appear on the resources page with the framework included. The public branch names remain City Groups, Collectives, and Bible Club. No live-page change is recorded by this clarification. DEC-082 (October 26) separately authorizes the formation framework in the two guides on the public resources page; neither the clarification nor DEC-082 authorizes a landing-page rewrite.
 - Paul explicitly included Lafayette in the published group set.

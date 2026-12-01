@@ -42,9 +42,11 @@ Official under [[08 Archive/Decisions/Decision History#DEC-065 — Fall 2026 Ope
 | Broomfield | Aaron & Minette McGeehon | Weekly, Wednesdays 7:00–8:30pm | October 14 | Broomfield |
 | Thornton | Conner & Rachel O'Brien | Every other Friday, 6:00–8:00pm | October 16 | Thornton |
 | Westminster (Young Adults City Group) | Bobby Pascale & Dominique Simon | Weekly, Tuesdays 7:00–8:30pm | October 20 | Westminster |
-| Run Club (co-ed, ages 18 and up) | Jeremy & Glenys Parker | Weekly, Saturdays 7:00–9:00am | November 7 | Broomfield |
+| Run Club (co-ed, ages 18 and up), **paused until spring** | Jeremy & Glenys Parker | Weekly, Saturdays 7:00–9:00am | November 7 | Broomfield |
 
 As of October 19, two of these City Groups had no one signed up yet. On November 20 Paul reported that four of the six have started meeting and two have not, because not enough people are showing up. They stay open and start whenever people join; meanwhile their leaders are encouraged to join another City Group ([[08 Archive/Decisions/Decision History#DEC-075 — City Groups Waiting for Members|DEC-075]]; BWR-040; see [[07 Operations/Workflows/Group Launch Readiness#When No One Has Joined Yet|When No One Has Joined Yet]]). All six scheduled start dates, including Run Club on November 7, have passed; per-group appointment and final-readiness evidence is still open (BWR-010).
+
+**December 1, 2026:** Run Club is paused until spring. Its directory card stays up marked "Relaunching in Spring 2027," and its Church Center group is unlisted with enrollment closed ([[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094]]; BWR-048). Five City Groups remain open for Fall 2026. The relaunch date is not yet set.
 
 ## Group Launch Sunday
 

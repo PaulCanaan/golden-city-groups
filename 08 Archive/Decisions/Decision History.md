@@ -1094,6 +1094,16 @@ The open questions below originated in the July 27, 2026 snapshot; their statuse
 - **Implications:** Use the [[06 Resources/Leader Development/Monthly Groups Ministry Newsletter|newsletter planning note]] to capture ideas and the [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production|production workflow]] for drafts. BWR-047 carries the first-issue setup.
 - **Implementation direction from Paul:** Use the first Saturday at 8:00 a.m. Mountain Time for the monthly Planning Center email. Include church and Groups & Classes news and a short leader-equipping article. Use the Christian calendar for Advent and Lent devotional ideas and include formation and ministry orientation at launches. See the [[06 Resources/Leader Development/Groups Ministry Newsletter Content Calendar|Newsletter Content Calendar]] for candidate issue dates and topics.
 
+### DEC-094 — Run Club Paused until Spring
+
+- **Decision:** Run Club pauses its gatherings until spring. It stays on the Fall 2026 directory marked "Relaunching in Spring 2027" instead of being deleted, and its Church Center group is unlisted with enrollment closed. The group is paused, not closed: its Planning Center record and members are kept so it can return.
+- **Status:** Confirmed as reported. On December 1, 2026, Jeremy Parker (Run Club co-leader) told Paul that he had talked with Russ and that they were pausing Run Club until spring, and asked for it to be taken off the site. Paul relayed this and directed that the card stay up with a "Relaunching in Spring 2027" note while the Planning Center group is unlisted. The repository holds no separate record of Russ's words.
+- **Date and source:** December 1, 2026. Jeremy's message to Paul, relayed by Paul.
+- **Domain:** City Groups
+- **Owner:** Paul updates the Squarespace directory card and the Church Center group settings, and coordinates the spring decision with Jeremy and Russ.
+- **Implications:** Run Club is not a Fall 2026 offering to join. The [[12 Ministry Website/Groups Page|Groups Page]] records the paused card text, and the [[07 Operations/Annual Rhythm/2026/Fall 2026 Group Profile Cards#6. Run Club|Run Club profile card]] keeps the original text for the relaunch. BWR-048 carries the listing changes and the spring restart question.
+- **Boundary:** Spring 2027 has no set date. Whether Run Club returns for the February 7 Spring Group Launch (DEC-087), and in what form, needs Jeremy's and Russ's direction; this record does not decide it. It supersedes DEC-065 only for Run Club's active status.
+
 ## Open Questions
 
 The open questions below originated in the July 27, 2026 snapshot; their statuses may note later resolution. The current decision queue is maintained in [[00 Dashboard/Staff Decision Brief|Staff Decision Brief]].
