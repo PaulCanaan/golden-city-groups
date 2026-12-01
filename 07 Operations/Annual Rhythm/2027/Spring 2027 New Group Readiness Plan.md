@@ -10,6 +10,7 @@ What this plan is and is not:
 
 - **Confirmed** dates and requirements are cited to their decision or workflow.
 - **Paul's direction, December 1, 2026:** all six new groups are City Groups. Each uses the City Group Profile form, the [[07 Operations/Workflows/Group Launch Readiness|Group Launch Readiness]] workflow, and the City Group Guide acknowledgement (DEC-092). This rests on Paul's ministry design responsibility (DEC-021) and follows his September 29 clarification placing activity-based and young adults expressions under City Groups (DEC-052). Record it through the [[07 Operations/Workflows/Decision Recording Workflow|Decision Recording Workflow]] at the December 7 review.
+- **What "City Group" means (Paul, December 1, 2026):** City Groups are Golden City Church's featured groups, named for the church rather than for a neighborhood. A City Group can gather around an interest, an activity, a life stage, or prayer as naturally as around a place. Several canonical pages still describe City Groups as location-based ([[03 Groups/Groups Overview|Groups Overview]], [[03 Groups/City Groups/City Groups Overview|City Groups Overview]]). Reconcile that wording at the December 7 review rather than here.
 - Items marked *(Suggestion)* are planning proposals with no decision behind them.
 - **Questions** are for Paul, or for Russ where his authority applies. The plan does not answer them.
 - Interest, a conversation, a row on a dashboard, or a Planning Center record does not appoint anyone or make an offering ready. Russ or his designated pastor gives final readiness approval (DEC-021) and primary appointments (DEC-027).
@@ -71,7 +72,7 @@ January's 21 days of prayer and fasting fall inside this window (DEC-080). Confi
 
 ## Group Tracks
 
-Every track is a City Group under Paul's December 1 direction. Each lists the questions to settle and the checks particular to it. Where a question needs Russ, it says so.
+Every track is a City Group, one of GCC's featured groups, under Paul's December 1 direction. Each lists the questions to settle and the checks particular to it. Where a question needs Russ, it says so.
 
 ### Track A — Lifting Club
 
