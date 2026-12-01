@@ -132,4 +132,4 @@ Not verified: Celebrate Recovery's minimum time in recovery for leaders, whether
 - [[Care Group Guide]]
 - [[GCC Group Leader Agreement]]: Policies 1–7 and the BWR-041 open questions
 - [[Safeguarding and Escalation Resource Gap Audit]]
-- [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan|Spring 2027 New Group Readiness Plan]] (in review, PR 14)
+- [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan|Spring 2027 New Group Readiness Plan]]
