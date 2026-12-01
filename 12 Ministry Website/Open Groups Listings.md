@@ -11,7 +11,7 @@ From [[12 Ministry Website/Ministry Website Overview|Ministry Website]]
 - **City Groups** in the official DEC-065 Fall 2026 set. The operating standard remains that the leader is ready to lead, the City Group Profile is submitted and reviewed, and the Planning Center group is built; however, the repository does not contain the per-group appointment or final-readiness evidence, so publication must not be used as proof that those gates were completed.
 - **Men's Collective, Women's Collective, and *Planted.*,** whose profiles Paul prepares with their leaders.
 
-Run Club and the Young Adults City Group (the Westminster group) are listed as City Groups from October 3. Youth City Group remains deferred and is not listed.
+Run Club and the Young Adults City Group (the Westminster group) are listed as City Groups from October 3. Youth City Group remains deferred and is not listed. Run Club is paused until spring from December 1 and is taken off the directory ([[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094]]).
 
 ## Fall 2026 Publication
 
