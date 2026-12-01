@@ -37,6 +37,7 @@ Resources for discerning, preparing, and supporting approved leaders:
 - [[07 Operations/Workflows/Leader Support Check-In]] — simple leader care without assuming a formal coaching layer
 - [[Collective Leader Guide|Collective Leader Guide]] — supportive guidance for Men's and Women's Collective leaders. Use the published edition for the role acknowledgement (DEC-092).
 - [[City Group Guide]] — the City Group leader's guide to purpose, gathering practice, formation, and support. Use the published edition for the role acknowledgement (DEC-092).
+- [[Care Group Guide]] — draft guide for Care Groups (City Groups for addiction recovery, mental health, and similar needs), with its [[Care Group Research|research notes]]. Not approved; Russ's decisions are pending.
 - [[GCC Group Leader Agreement]] — the approved policies and minimum boundaries every group leader affirms (DEC-077); a few pastoral questions remain open. The pastoral review draft is archived at [[08 Archive/Decisions/2026-10-01 Group Leader Policies — Draft for Pastoral Review|2026-10-01 Group Leader Policies — Draft for Pastoral Review]]
 - [[Safeguarding and Escalation Resource Gap Audit]] — evidence, policy-location, escalation, data, and launch-blocker audit for pastoral review
 

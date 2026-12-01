@@ -110,7 +110,7 @@ Every track is a City Group, one of GCC's featured groups, under Paul's December
 
 This track needs the most care and probably the longest runway. Its questions and checks also apply to Track C.
 
-**Care Groups and the Care Group Guide.** Paul named groups that serve recovery, mental health, and similar needs **Care Groups** on December 1, 2026. They remain City Groups. Paul has asked for a Care Group Guide for the Groups resources library, now in development. Once it is approved, both Care Groups follow it, and their leaders acknowledge it alongside the City Group Guide. Until then, the checks below stand.
+**Care Groups and the Care Group Guide.** Paul named groups that serve recovery, mental health, and similar needs **Care Groups** on December 1, 2026. They remain City Groups. Paul has asked for a Care Group Guide for the Groups resources library; the [[Care Group Guide|draft]] is in review. Once it is approved, both Care Groups follow it, and their leaders acknowledge it alongside the City Group Guide. Until then, the checks below stand.
 
 - **Form:** a City Group. Freedom Groups remain future planning only (DEC-036), and the Fall 2027 Freedom Class pilot is a separate, approved leader pilot (DEC-088). Keep this group distinct from both.
 - **Questions for Russ:**
