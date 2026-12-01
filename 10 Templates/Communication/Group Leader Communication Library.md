@@ -38,7 +38,7 @@ Use relational language with prospective leaders: **Group Leader Conversation**,
 
 Standard placeholders:
 
-`[First Name]` · `[Group Name]` · `[Date]` · `[Time]` · `[Location]` · `[Duration]` · `[Meeting Option 1]` · `[Meeting Option 2]` · `[Meeting Option 3]` · `[What to Bring / Preparation]` · `[Group Start Date]` · `[Planning Center / Public Listing]` · `[Leader Resources Link]` · `[Resource or Update]` · `[Area]` · `[Upcoming Leader Gathering]`
+`[First Name]` · `[Group Name]` · `[Date]` · `[Time]` · `[Location]` · `[Duration]` · `[Meeting Option 1]` · `[Meeting Option 2]` · `[Meeting Option 3]` · `[What to Bring / Preparation]` · `[Group Start Date]` · `[Planning Center / Public Listing]` · `[Leader Resources Link]` · `[Resource or Update]` · `[Area]` · `[Upcoming Leader Gathering]` · `[Season]` · `[Area of Interest]`
 
 ## Journey Map
 
@@ -130,6 +130,7 @@ Hi [First Name],
 
 - **Lead a Group form:** Thanks again for filling out the Lead a Group form and expressing interest in leading or hosting a group at Golden City.
 - **Serve Team Interest Form:** About a month ago, you filled out the Serve Team Interest Form and expressed interest in leading a group as a way to get more involved at Golden City Church. Thanks again for your heart to be planted in the local church and your passion for making disciples!
+- **Personal invitation (no form submitted):** I've been praying about the groups we could start this [Season], and you came to mind. You've shared your heart for [Area of Interest] before, and I'd love to explore with you whether leading a group might be a next step.
 
 I'd love to grab coffee with you and have a Group Leader Conversation. We'll talk about your story, your experience with community, what you're interested in, and what leading or hosting a group at Golden City could look like.
 
