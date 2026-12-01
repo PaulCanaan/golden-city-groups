@@ -23,6 +23,8 @@ Research behind each proposal, with sources, is in [[Care Group Research]].
 
 **What this guide does not do:** it creates no policy, appoints no one, approves no curriculum or partner ministry, and makes no group ready. Appointment and readiness stay with Russ (DEC-021). Where this draft and the agreement differ, the agreement governs.
 
+**Publication hold (Paul, December 1, 2026).** "Do not publish the Care Group Guide until we are certain to have care groups for the next spring semester. Save the draft though." Keep the draft and the unpublished Sanity entry; publish only after Care Groups are confirmed for Spring 2027 (BWR-049) and the steps below are done.
+
 **Public edition.** The text from [[#Thank you for leading]] through [[#Keep these close]] is written for the [Groups Resources Library](https://resources.goldencity.church/) under Other Resources, alongside the City Group Guide (DEC-082 placement pattern). Before publication: Russ's decisions, Paul's review of the prose, removal of every *(Proposed …)* marker, a PDF in the [[06 Resources/Brand/Groups Resource Style|Groups Resource Style]], and the [[07 Operations/Workflows/Website Publication and Maintenance#Groups Resources Release|Groups Resources Release]] checks. An unpublished Sanity draft (`care-group-guide`, Other Resources, not cleared for public distribution, no PDF) was created on December 1, 2026 to hold the public text for review; it does not appear on the site.
 
 ## Thank you for leading

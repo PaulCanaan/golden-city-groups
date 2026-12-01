@@ -22,7 +22,7 @@ From [[12 Ministry Website/Ministry Website Overview|Ministry Website]]
 | Collectives Resources | Galatians Study | Six sessions with two-page handouts (DEC-076). Paul approved the Session 1–2 handouts for both Collectives for public publication on October 22, and they went live that day; later sessions follow the standing publishing process. |
 | Other Resources | CoJourner leader equipping | Continued development for the library approved November 23 (DEC-090). See [[06 Resources/Leader Development/CoJourner\|CoJourner]] for the early source, development plan, and applicable release review (BWR-019). |
 | Other Resources | [City Group Guide](https://resources.goldencity.church/resources/city-group-guide/), [Collective Leader Guide](https://resources.goldencity.church/resources/collective-leader-guide/), [GCC Group Leader Agreement](https://resources.goldencity.church/resources/gcc-group-leader-agreement/) | All three public links verified November 23. See [[06 Resources/Leader Development/Leader Training#Leader Acknowledgements\|Leader Acknowledgements]] for leader use (DEC-092). |
-| Other Resources | Care Group Guide (planned) | Draft in [[Care Group Guide]]. Not for publication until Russ's decisions, Paul's review, and a PDF; a Sanity draft entry may hold the text, with no PDF uploaded. |
+| Other Resources | Care Group Guide (planned) | Draft in [[Care Group Guide]]. On hold at Paul's direction (December 1) until Care Groups are confirmed for Spring 2027; then Russ's decisions, Paul's review, and a PDF come before publication; a Sanity draft entry may hold the text, with no PDF uploaded. |
 
 ## Before Publishing
 
