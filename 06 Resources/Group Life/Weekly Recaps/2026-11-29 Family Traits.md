@@ -5,9 +5,9 @@ message_title: "Family Traits"
 series:
 week:
 passage: "Acts 4:29–33; Deuteronomy 15:7–11"
-status: Draft
+status: Approved
 posted:
-public_publication_approved:
+public_publication_approved: 2026-12-01
 ---
 
 # Family Traits
