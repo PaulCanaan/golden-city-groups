@@ -112,7 +112,7 @@ Remake these six cards from the live page before the set is used again. Broomfie
 
 ### 6. Run Club
 
-*Paused until spring from December 1, 2026 ([[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094]]). Do not hand out this card until Run Club restarts; its text is kept here for that return.*
+*Paused until spring from December 1, 2026 ([[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094]]). Do not hand out this card until Run Club relaunches; its original text is kept here for that return.*
 
 **City Group** · Jeremy & Glenys Parker
 

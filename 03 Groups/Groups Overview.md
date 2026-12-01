@@ -25,7 +25,7 @@ For Collectives: Men's Collective meets every other Tuesday at 6:30pm from Octob
 
 For City Groups, leaders design frequency, day, time, resource, and descriptive features (DEC-052). October 4 was the confirmed lobby-presentation date (DEC-051); the repository does not yet record the event outcome ([[00 Dashboard/Biweekly Review Queue|BWR-028]]).
 
-Fall 2026 has six City Groups: Erie, Lafayette, Broomfield, Thornton, Westminster (a Young Adults City Group), and Run Club ([[08 Archive/Decisions/Decision History#DEC-065 — Fall 2026 Open Groups|DEC-065]]). Run Club is paused until spring as of December 1 and is no longer publicly listed ([[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094]]). Youth City Group remains deferred under DEC-022.
+Fall 2026 has six City Groups: Erie, Lafayette, Broomfield, Thornton, Westminster (a Young Adults City Group), and Run Club ([[08 Archive/Decisions/Decision History#DEC-065 — Fall 2026 Open Groups|DEC-065]]). Run Club is paused until spring as of December 1; its directory card is marked "Relaunching in Spring 2027" ([[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094]]). Youth City Group remains deferred under DEC-022.
 
 ## Connections
 

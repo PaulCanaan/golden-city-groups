@@ -69,7 +69,7 @@ The July 27, 2026 Planning Center export contains seven non-archived records. Th
 ### Reconciliation needed
 
 - Run Club and a Young Adults City Group launched as Fall 2026 City Groups ([[08 Archive/Decisions/Decision History#DEC-065 — Fall 2026 Open Groups|DEC-065]]) with public Church Center groups; the July snapshot above shows Run Club as unlisted and is now outdated. Youth City Group remains deferred under DEC-022.
-- Run Club is paused until spring ([[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094]]). On December 1 its Church Center group was still public. Set its visibility to private rather than archiving it, so the record and members stay ready for a spring return (BWR-048).
+- Run Club is paused until spring ([[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094]]). On December 1 its Church Center group was still public. Under **Settings → Availability on Church Center**, set **Visibility** to *Direct link only* and **Close enrollment** with a custom closed message about the Spring 2027 relaunch, rather than archiving it, so the record and members stay ready (BWR-048). Run Club is the only public group in *Unique Groups*, so that type will no longer appear when people browse Church Center.
 - Reconcile names, descriptions, schedules, locations, events, and enrollment status between the website and Church Center.
 - Review the ongoing purpose, access, privacy, and chat settings of the Launch Team records.
 - Add capacities, tags, or limits only where an approved need and accountable owner justify them.

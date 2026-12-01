@@ -141,7 +141,7 @@ Each decision receives one primary domain for navigation. A domain does not chan
 | DEC-091 | [[08 Archive/Decisions/Decision History#DEC-091 — Congregational Leader Interest after the First Launch\|Congregational Leader Interest after the First Launch]] | Confirmed operational direction from Paul | 2026-11-23 | Leadership | — | — | Paul (intake coordination) |
 | DEC-092 | [[08 Archive/Decisions/Decision History#DEC-092 — Leader Acknowledgements for Group Readiness\|Leader Acknowledgements for Group Readiness]] | Confirmed implementation of existing agreement and guide direction | 2026-11-23 | Safety & Care | — | — | Paul (preparation and verification) |
 | DEC-093 | [[08 Archive/Decisions/Decision History#DEC-093 — Monthly Groups Ministry Newsletter\|Monthly Groups Ministry Newsletter]] | Confirmed development direction. First-Saturday 8:00 a.m. MT send rhythm established. | 2026-11-23 | Communication | — | — | Paul |
-| DEC-094 | [[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring\|Run Club Paused until Spring]] | Confirmed as reported by Paul from Run Club's leader, who agreed it with Russ; spring return date open | 2026-12-01 | City Groups | DEC-065 (Run Club active status only) | — | Paul (listings); Russ and Jeremy (spring return) |
+| DEC-094 | [[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring\|Run Club Paused until Spring]] | Confirmed as reported by Paul from Run Club's leader, who agreed it with Russ; card stays up marked Relaunching in Spring 2027; date open | 2026-12-01 | City Groups | DEC-065 (Run Club active status only) | — | Paul (listings); Russ and Jeremy (spring return) |
 
 ## Open Decisions
 
