@@ -1,7 +1,7 @@
 ---
 record_type: collective-participant-handout
 audience: "Women's Collective"
-gathering_date: 2026-11-24
+gathering_date: 2026-12-01
 study_id: G04
 chapter: Galatians 4
 version: 1.0

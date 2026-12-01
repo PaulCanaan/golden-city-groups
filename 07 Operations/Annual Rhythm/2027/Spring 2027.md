@@ -22,7 +22,7 @@ Russ approved a 16-week planning window for Spring 2027 ([[08 Archive/Decisions/
 
 Use [[06 Resources/Leader Development/CoJourner|CoJourner]] at the January 30 Collaboration to equip group leaders for spring ([[08 Archive/Decisions/Decision History#DEC-090 — Spring Leader Equipping and CoJourner Resource Development|DEC-090]]). DEC-045 provides a four-session biweekly plan with a pre-launch completion target. Use the December 7 review to settle the January 30 content, source access, facilitator, and cohort dates or a revised completion target (BWR-019 and BWR-045). If four sessions are exactly two weeks apart and January 30 counts, the pre-launch schedule would run December 19 to January 30. These are planning calculations.
 
-Use the December 7 handoff to decide whether to open an additional leader-interest window for the congregation (DEC-091). Review [[06 Resources/Leader Development/Leader Training#Leader Acknowledgements|Leader Acknowledgements]] with new and returning leaders before they serve (DEC-092).
+Use the December 7 handoff to decide whether to open an additional leader-interest window for the congregation (DEC-091). The [[07 Operations/Annual Rhythm/2027/Spring 2027 New Group Readiness Plan|Spring 2027 New Group Readiness Plan]] organizes Paul's outreach to prospective leaders for new groups, with a backward timeline to February 7 (BWR-049). Review [[06 Resources/Leader Development/Leader Training#Leader Acknowledgements|Leader Acknowledgements]] with new and returning leaders before they serve (DEC-092).
 
 Groups may keep meeting during January's 21 days of prayer and fasting or wait until spring launch. Coordinate the church's actual dates and communicate each group's plan.
 
