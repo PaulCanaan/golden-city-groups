@@ -16,8 +16,8 @@ Use the monthly issue nearest each Group Launch. Aim for the first-Saturday issu
 
 | Send slot | At Golden City Church | In Groups & Classes | Short leader-equipping article |
 |---|---|---|---|
-| Dec 5, 2026 | Advent and the Christmas Candlelight service, Dec 24 at 4:00 p.m. at Legacy High School. [GCC announcement](https://www.goldencity.church/) | Fall wrap-up and January planning | Advent devotional on waiting with hope in Christ |
-| Jan 2, 2027 | Russ's 21 days of prayer and fasting. Confirm dates and invite groups to participate as they choose. | January group plans and the January 30 Collaboration | Praying for the people God has entrusted to us |
+| Dec 5, 2026 | Advent and the Christmas Candlelight service, Dec 24 at 4:00 p.m. at Legacy High School. [GCC announcement](https://www.goldencity.church/) | Fall wrap-up and January planning | Advent devotional on waiting with hope in Christ. *No issue note is recorded for this slot. Its fall thanks carry into January 2.* |
+| Jan 2, 2027 | Russ's 21 days of prayer and fasting. Confirm dates and invite groups to participate as they choose. | **First issue** (Paul confirmed December 16, 2026). Thanks for the fall, January group plans, Paul's spring conversations with leaders, and the January 30 Collaboration | Praying for the people God has entrusted to us |
 | Feb 6, 2027 | How Groups & Classes serve GCC's mission and values | **Spring launch issue** for February 7. Introduce the ministry, leader communication, and resource access. | Belonging, Beholding, and Becoming in a group's first gathering. Include a brief Lent preview if useful. |
 | Mar 6, 2027 | Lent and confirmed Holy Week or Easter plans | Spring semester updates and any spring-break changes | Lenten devotional on returning to Christ, with a group prayer prompt |
 | Apr 3, 2027 | Easter follow-up and April church updates | Mid-semester leader check-in and confirmed gatherings | Practicing resurrection hope in everyday group life |
@@ -29,6 +29,27 @@ Use the monthly issue nearest each Group Launch. Aim for the first-Saturday issu
 | Oct 2, 2027 | Confirmed October church updates | Fall study and leader support updates. Mention the Freedom Class pilot when arrangements are confirmed. | Leading a deeper Scripture discussion that invites a faithful response |
 | Nov 6, 2027 | Confirmed November church news and giving thanks | Fall closeout and holiday schedule checks | Gratitude as a practice of paying attention to God's work |
 | Dec 4, 2027 | Advent and confirmed Christmas dates | Fall wrap-up and January plans as confirmed | Advent devotional on making room for Christ and welcoming others |
+
+## Production Dates
+
+Working dates from the [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production#Production Timeline|production timeline]]. Under review; adjust for holidays.
+
+| Send (Sat 8:00 a.m. MT) | Draft ready (Mon) | Paul's review (Thu) | Pastoral review, if needed (Mon) | Scheduled in Planning Center (Wed) |
+|---|---|---|---|---|
+| Jan 2, 2027 | Dec 21 | Dec 29 (holiday shift) | Dec 29 | Dec 30 |
+| Feb 6, 2027 | Jan 25 | Jan 28 | Feb 1 | Feb 3 |
+| Mar 6, 2027 | Feb 22 | Feb 25 | Mar 1 | Mar 3 |
+| Apr 3, 2027 | Mar 22 | Mar 25 | Mar 29 | Mar 31 |
+| May 1, 2027 | Apr 19 | Apr 22 | Apr 26 | Apr 28 |
+| Jun 5, 2027 | May 24 | May 27 | May 31 | Jun 2 |
+| Jul 3, 2027 | Jun 21 | Jun 24 | Jun 28 | Jun 30 |
+| Aug 7, 2027 | Jul 26 | Jul 29 | Aug 2 | Aug 4 |
+| Sep 4, 2027 | Aug 23 | Aug 26 | Aug 30 | Sep 1 |
+| Oct 2, 2027 | Sep 20 | Sep 23 | Sep 27 | Sep 29 |
+| Nov 6, 2027 | Oct 25 | Oct 28 | Nov 1 | Nov 3 |
+| Dec 4, 2027 | Nov 22 | Nov 24 (Thanksgiving shift) | Nov 29 | Dec 1 |
+
+The February 6 launch issue depends on what is settled at the January 30 Collaboration, so its draft may need a final pass on February 1.
 
 Seasonal references use the Western Christian calendar. Advent starts November 29 in 2026 and November 28 in 2027. In 2027 Ash Wednesday is February 10 and Easter Sunday is March 28. [2026 Advent calendar](https://www.usccb.org/prayer-worship/liturgical-year/advent) · [2027 liturgical calendar](https://www.usccb.org/resources/2027cal.pdf)
 

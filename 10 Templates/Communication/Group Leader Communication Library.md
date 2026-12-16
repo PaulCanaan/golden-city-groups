@@ -437,9 +437,23 @@ Golden City Church
 
 Send it personally, one leader or couple at a time, never in the leaders' group chat. Joining another group is an invitation, not a requirement.
 
+### Text — End-of-Season Thanks
+
+- **Stage:** Ongoing support
+- **Channel:** Text
+- **Purpose:** Thank a leader at the close of a season and ask how to pray for them, with no request attached.
+- **Trigger:** The last gatherings of a season, before any conversation about the next season ([[05 Leadership/Fall 2026 Leader Appreciation|Fall 2026 Leader Appreciation]]).
+- **Owner:** Groups Director
+- **Variables:** `[First Name]`, `[Something Specific]`
+- **Status:** Draft; proposed 2026-12-16, not yet used
+
+> Hey [First Name], as this season wraps up I just want to say thank you. You said yes to leading at a brand-new church, and I've seen [Something Specific]. That matters more than you probably know. I'm praying for you and your family this Christmas. Is there anything specific I can be praying for? No need to reply right away. Rest well.
+
+Send it personally, one leader or couple at a time, never in the leaders' group chat. Keep it free of any ask about next season; that comes in its own conversation. Prayer requests that come back stay with the Groups Director and out of this repository.
+
 ## Season Renewal
 
-Use these at the end of a season to thank each serving leader and invite a renewal conversation. The [[07 Operations/Annual Rhythm/2027/Spring 2027 Leader Pathway Plan|Spring 2027 Leader Pathway Plan]] holds the conversation shape and timeline. **Status: Draft, December 16, 2026. Paul reviews the wording before first use.** Send personally, one leader or couple at a time, never in the leaders' group chat. A leader's answer is their intention; continuing still follows acknowledgement and Russ's disposition.
+Use these at the end of a season to thank each serving leader and invite a renewal conversation. The [[07 Operations/Annual Rhythm/2027/Spring 2027 Leader Pathway Plan|Spring 2027 Leader Pathway Plan]] holds the conversation shape and timeline. **Status: Draft, December 16, 2026. Paul reviews the wording before first use.** Send these after the [[#Text — End-of-Season Thanks|End-of-Season Thanks]], so the thank-you stands on its own first. Send personally, one leader or couple at a time, never in the leaders' group chat. A leader's answer is their intention; continuing still follows acknowledgement and Russ's disposition.
 
 ### Email — Thank You and Renewal Invitation
 
