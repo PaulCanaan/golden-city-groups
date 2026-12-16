@@ -10,6 +10,7 @@ meeting_day:
 meeting_time:
 launch_date:
 planning_center_url:
+season_disposition:
 ---
 
 # Group Name
@@ -25,6 +26,7 @@ Use for the permitted non-sensitive ministry working record in the existing loca
 
 - Put the leaders' published description directly under the heading. Leave it out until the group is published.
 - Manage assigned leaders in the `leaders` property using links to their records in All Leaders, and list the same links under Leaders. Check `current_semester` for groups participating in the current semester, including planned groups with assigned leaders. Clear it when the group is no longer part of the current semester. Current Leaders derives its membership from these two properties; semester participation does not establish appointment or launch readiness. Reopen that Base after changing group properties to refresh its cross-note results.
+- `season_disposition` is `Continue`, `Change`, `Pause`, `Close`, or `Pending` from [[07 Operations/Workflows/Semester Planning#Close the outgoing season|season closeout]]. It records Paul's handoff, not Russ's readiness approval.
 
 ## Group Snapshot
 

@@ -38,7 +38,7 @@ Use relational language with prospective leaders: **Group Leader Conversation**,
 
 Standard placeholders:
 
-`[First Name]` · `[Group Name]` · `[Date]` · `[Time]` · `[Location]` · `[Duration]` · `[Meeting Option 1]` · `[Meeting Option 2]` · `[Meeting Option 3]` · `[What to Bring / Preparation]` · `[Group Start Date]` · `[Planning Center / Public Listing]` · `[Leader Resources Link]` · `[Resource or Update]` · `[Area]` · `[Upcoming Leader Gathering]` · `[Season]` · `[Area of Interest]`
+`[First Name]` · `[Group Name]` · `[Date]` · `[Time]` · `[Location]` · `[Duration]` · `[Meeting Option 1]` · `[Meeting Option 2]` · `[Meeting Option 3]` · `[What to Bring / Preparation]` · `[Group Start Date]` · `[Planning Center / Public Listing]` · `[Leader Resources Link]` · `[Resource or Update]` · `[Area]` · `[Upcoming Leader Gathering]` · `[Season]` · `[Next Season]` · `[Reply By Date]` · `[Area of Interest]`
 
 ## Journey Map
 
@@ -50,6 +50,7 @@ Standard placeholders:
 | Step 3 — Attended Training | [[#Email — Training Invitation\|Email invitation]] · [[#Text — Training Invitation / Reminder\|Text invitation/reminder]] · [[#Email — Leader Resources / What We Provide\|Leader resources]] |
 | Step 4 — Small Group Launched | [[#Email — Ready to Launch\|Email readiness confirmation]] · [[#Text — Launch Encouragement\|Launch encouragement]] · [[#Text — First Gathering Check-In\|First-gathering check-in]] |
 | Ongoing support | [[#Email — Leader Check-In\|Email check-in]] · [[#Text — Leader Check-In\|Text check-in]] · [[#Text — Leader Encouragement\|Encouragement]] · [[#Text — Group Waiting for Members\|Group waiting for members]] |
+| Season renewal | [[#Email — Thank You and Renewal Invitation\|Email invitation]] · [[#Text — Renewal Invitation\|Text invitation]] · [[#Text — Thank You for Resting Well\|Leader resting this season]] |
 
 ## Step 0 — Interest Submitted
 
@@ -449,6 +450,58 @@ Send it personally, one leader or couple at a time, never in the leaders' group 
 > Hey [First Name], as this season wraps up I just want to say thank you. You said yes to leading at a brand-new church, and I've seen [Something Specific]. That matters more than you probably know. I'm praying for you and your family this Christmas. Is there anything specific I can be praying for? No need to reply right away. Rest well.
 
 Send it personally, one leader or couple at a time, never in the leaders' group chat. Keep it free of any ask about next season; that comes in its own conversation. Prayer requests that come back stay with the Groups Director and out of this repository.
+
+## Season Renewal
+
+Use these at the end of a season to thank each serving leader and invite a renewal conversation. The [[07 Operations/Annual Rhythm/2027/Spring 2027 Leader Pathway Plan|Spring 2027 Leader Pathway Plan]] holds the conversation shape and timeline. **Status: Draft, December 16, 2026. Paul reviews the wording before first use.** Send these after the [[#Text — End-of-Season Thanks|End-of-Season Thanks]], so the thank-you stands on its own first. Send personally, one leader or couple at a time, never in the leaders' group chat. A leader's answer is their intention; continuing still follows acknowledgement and Russ's disposition.
+
+### Email — Thank You and Renewal Invitation
+
+- **Stage:** Season renewal
+- **Channel:** Email
+- **Purpose:** Thank the leader for the season and invite a conversation about the next one.
+- **Trigger:** The leader's group has finished its season, or is close to it.
+- **Owner:** Groups Director
+- **Variables:** `[First Name]`, `[Group Name]`, `[Season]`, `[Next Season]`, `[Meeting Option 1]`, `[Meeting Option 2]`, `[Reply By Date]`
+- **Status:** Draft
+
+**Subject:** Thank you for leading [Group Name]
+
+Hi [First Name],
+
+Thank you for leading [Group Name] this [Season]. You opened your life and your time so people could belong, pray, and open the Scriptures together, and that is no small thing. I'm grateful for you.
+
+As we look toward [Next Season], I'd love to sit down with you, hear how the season went, and pray together about what's next. Whether you'd like to keep leading, change something, take a different role, or rest for a season, I want to help you discern that well. There's no wrong answer.
+
+Would [Meeting Option 1] or [Meeting Option 2] work for coffee or a call? If you can, let me know where you're leaning by [Reply By Date] so we can plan the spring together.
+
+Paul<br>
+Groups Ministry<br>
+Golden City Church
+
+### Text — Renewal Invitation
+
+- **Stage:** Season renewal
+- **Channel:** Text
+- **Purpose:** Thank the leader and arrange a renewal conversation.
+- **Trigger:** Same as the email; use when text is the leader's usual channel.
+- **Owner:** Groups Director
+- **Variables:** `[First Name]`, `[Group Name]`, `[Next Season]`
+- **Status:** Draft
+
+> Hey [First Name]! Thank you so much for leading [Group Name] this season. I'm really grateful for you. I'd love to grab coffee or hop on a call before [Next Season] to hear how it went and pray about what's next for you, whether that's leading again, changing something, or taking a rest. What works for you in the next couple of weeks?
+
+### Text — Thank You for Resting Well
+
+- **Stage:** Season renewal
+- **Channel:** Text
+- **Purpose:** Honor a leader who has decided to step back for a season.
+- **Trigger:** The leader has said they will rest or step back.
+- **Owner:** Groups Director
+- **Variables:** `[First Name]`, `[Group Name]`
+- **Status:** Draft
+
+> Thanks for being honest with me, [First Name]. Resting is a good and faithful choice, and I'm so thankful for the way you served [Group Name]. You're still very much part of this family. Let me know how I can pray for you, and if you'd like help finding a group to join this spring, I'd be glad to help.
 
 ## Fall 2026 Recruitment Example
 

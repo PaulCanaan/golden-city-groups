@@ -43,6 +43,12 @@ properties:
     displayName: Owner
   planning_center_url:
     displayName: Planning Center
+  pathway:
+    displayName: Pathway
+  renewal_status:
+    displayName: Renewal Status
+  renewal_conversation_date:
+    displayName: Renewal Conversation
 views:
   - type: table
     name: All Leaders
@@ -135,3 +141,68 @@ views:
       - launch_date
       - last_contact
       - owner
+  - type: table
+    name: Renewal Conversations
+    filters:
+      and:
+        - pathway == "Returning"
+    groupBy:
+      property: renewal_status
+      direction: ASC
+    order:
+      - file.name
+      - formula.assigned_groups
+      - renewal_status
+      - renewal_conversation_date
+      - next_action
+      - next_action_date
+      - last_contact
+    sort:
+      - property: next_action_date
+        direction: ASC
+    summaries:
+      file.name: Filled
+  - type: table
+    name: January Conversations
+    filters:
+      and:
+        - pathway == "Application" || pathway == "Invited"
+        - workflow_stage == "Welcome email / call" || workflow_stage == "Interviewed"
+    groupBy:
+      property: workflow_stage
+      direction: DESC
+    order:
+      - file.name
+      - pathway
+      - group_interest
+      - interview_date
+      - next_action
+      - next_action_date
+      - last_contact
+    sort:
+      - property: interview_date
+        direction: ASC
+    summaries:
+      file.name: Filled
+  - type: table
+    name: Pipeline by Stage
+    filters:
+      and:
+        - status != "Completed"
+    groupBy:
+      property: workflow_stage
+      direction: ASC
+    order:
+      - file.name
+      - pathway
+      - group_interest
+      - formula.assigned_groups
+      - next_action
+      - next_action_date
+    sort:
+      - property: formula.stage_order
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    summaries:
+      file.name: Filled

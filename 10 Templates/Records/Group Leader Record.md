@@ -11,6 +11,9 @@ next_action:
 next_action_date:
 last_contact:
 leading_group:
+pathway:
+renewal_status:
+renewal_conversation_date:
 ---
 
 # Person Name
@@ -24,6 +27,7 @@ leading_group:
 Use for the permitted non-sensitive ministry working record in the existing local database. **Owner:** authorized ministry operator. **Trigger:** a working record is needed for an actual person or group. **Inputs:** verified permitted fields and links to the approved operational system; empty fields are not permission to collect sensitive information.
 
 - Name the note and its heading with the person's full name.
+- `pathway` is `Returning`, `Application`, or `Invited`. `renewal_status` and `renewal_conversation_date` apply to returning leaders; see [[11 Database/Spring 2027 Leader Pathway|Spring 2027 Leader Pathway]] for values. A renewal answer is the leader's intention, not an appointment.
 - Write dates as `YYYY-MM-DD`. `launch_date` is the start date of the group the person leads.
 - Current Leaders is calculated from assignments in each group's `leaders` property and its `current_semester` checkbox. A `leader_status` label or `leading_group` note alone does not put someone in the current-semester view. Manage those assignments in [[Groups Database.base|Groups Database]].
 - Interview Notes hold only a permitted outcome/status and operational next action. Narrative assessment, disclosures, references, screening, and pastoral information belong in the approved restricted system.

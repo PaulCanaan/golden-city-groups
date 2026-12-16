@@ -26,6 +26,8 @@ properties:
     displayName: Launch Date
   planning_center_url:
     displayName: Planning Center
+  season_disposition:
+    displayName: Season Disposition
 views:
   - type: table
     name: All Groups
@@ -107,3 +109,24 @@ views:
       - location_area
       - meeting_day
       - meeting_time
+  - type: table
+    name: Spring 2027 Handoff
+    filters:
+      and:
+        - current_semester == true || semester == "Spring 2027"
+    groupBy:
+      property: season_disposition
+      direction: ASC
+    order:
+      - file.name
+      - branch
+      - season_disposition
+      - group_status
+      - leaders
+      - meeting_day
+      - meeting_time
+    sort:
+      - property: file.name
+        direction: ASC
+    summaries:
+      file.name: Filled

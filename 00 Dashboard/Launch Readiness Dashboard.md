@@ -20,7 +20,7 @@ Use [[07 Operations/Workflows/Semester Planning|Semester Planning]] for the seas
 ### Scope and Leader Preparation
 
 - [ ] Confirm the launch dates, each offering's seasonal disposition, its accountable owner, and what can be announced.
-- [ ] Confirm leader and host assignments, appointment records, applicable training, and any backup roles. Check the signed Group Leader Acknowledgement and applicable guide acknowledgement through [[06 Resources/Leader Development/Leader Training#Leader Acknowledgements|Leader Acknowledgements]] (DEC-092).
+- [ ] Confirm leader and host assignments, appointment records, applicable training, and any backup roles. Track returning-leader renewal and January conversations by count in the [[07 Operations/Annual Rhythm/2027/Spring 2027 Leader Pathway Plan#Status Tracker|Leader Pathway Plan]] (BWR-050). Check the signed Group Leader Acknowledgement and applicable guide acknowledgement through [[06 Resources/Leader Development/Leader Training#Leader Acknowledgements|Leader Acknowledgements]] (DEC-092).
 - [ ] Decide whether an additional congregational leader-interest window fits the season. If so, confirm dates, scope, intake route, and follow-up owner (DEC-091).
 - [ ] Prepare the pre-launch Leader Collaboration and any additional leader training. Record arrangements and what leaders actually completed.
 
