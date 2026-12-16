@@ -74,6 +74,14 @@ Use [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production#Chur
 
 - [[06 Resources/Leader Development/2027-01-02 Groups Ministry Newsletter|2027-01-02 Groups Ministry Newsletter]] — Draft, awaiting Paul's review.
 
+## Audience List
+
+DEC-093 set the audience as current leaders, and the January 2, 2027 issue goes to the Planning Center list *Current Group Leaders* (5442069): leaders of active groups in the City Group, Collective, Unique Groups, and Classes group types, refreshed monthly.
+
+From the February issue the audience is **current and future** group leaders (DEC-100, Paul, December 16, 2026). A future leader is someone Paul has had a first conversation with: an open Small Group Leader Application card at Interviewed or later, or an open Leader Development & Multiplication card at In the Pathway or later. Applicants who have not yet talked with Paul stay out.
+
+The list *Current and Future Group Leaders* is not built yet. Its exact rules, settings, and read-back checks are in the [[07 Operations/Annual Rhythm/2027/Spring 2027 Planning Center Construction Plan|Spring 2027 Planning Center Construction Plan]]. Use it from the February 6 issue and record its ID here.
+
 ## Before the First Issue
 
 Paul confirmed January 2, 2027 as the first send on December 16, 2026. He reviews the draft and verifies the *Current Group Leaders* audience in Planning Center before scheduling. BWR-047 carries this setup into the existing review.

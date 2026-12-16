@@ -27,7 +27,18 @@ Optimize for long-term maintainability over completeness. Most entries should us
 - **Proposed** — under discussion and not yet governing
 - **Superseded** — replaced by a later decision
 
-### Open Questions
+#### DEC-100 — Newsletter Audience Includes Future Leaders
+
+- **Decision:** After the January 2, 2027 issue, the monthly Groups Ministry Newsletter goes to current group leaders and to future leaders once Paul has had a first conversation with them: people with an open Small Group Leader Application card at Interviewed or later, or an open Leader Development & Multiplication card at In the Pathway or later.
+- **Status:** Confirmed by Paul. The Planning Center list *Current and Future Group Leaders* is not built yet; the connector cannot create lists, so Paul builds it by hand.
+- **Date and approver:** December 16, 2026. Paul, as owner of ministry communication.
+- **Domain:** Communication
+- **Owner:** Paul.
+- **Evidence:** Paul's December 16 request for a list of current and future leaders for the newsletter, and his choice the same day of "after a first conversation" over every open prospect card or current leaders only.
+- **Implications:** Widens DEC-093's current-leader audience. The January 2 issue still goes to *Current Group Leaders* (5442069) because it carries the Fall leader renewal invitation (DEC-097). See the [[06 Resources/Leader Development/Monthly Groups Ministry Newsletter#Audience List|audience list]] build steps.
+- **Boundary:** Receiving the newsletter does not make anyone a leader or advance their card. Applicants who have not yet had a conversation stay out of the audience.
+
+## Open Questions
 
 The open questions below originated in the July 27, 2026 snapshot; their statuses may note later resolution. The current decision queue is maintained in [[00 Dashboard/Staff Decision Brief|Staff Decision Brief]].
 
