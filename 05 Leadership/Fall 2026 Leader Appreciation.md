@@ -4,7 +4,7 @@ From [[Leadership Overview|Leadership]]
 
 ## Document Status
 
-**Draft proposal, 2026-12-16. Not approved.** Paul asked what the church and the Groups ministry can do to thank group leaders as the Fall 2026 season closes. This note proposes a small plan from now through the [[07 Operations/Calendar Events/Spring 2027 Launch Day|February 7 Spring Group Launch]].
+**Draft proposal, 2026-12-16.** Russ approved appreciating Fall 2026 leaders at the December 7 staff meeting, as Paul reported ([[08 Archive/Decisions/Decision History#DEC-095 — Fall 2026 Leader Appreciation|DEC-095]]). The specific plan below is not approved beyond that. Paul asked what the church and the Groups ministry can do to thank group leaders as the Fall 2026 season closes. This note proposes a small plan from now through the [[07 Operations/Calendar Events/Spring 2027 Launch Day|February 7 Spring Group Launch]].
 
 - **Within Paul's operational role (DEC-021):** personal thanks, prayer, the end-of-season conversation, protecting rest, and the thank-you moment inside the already-approved [[07 Operations/Calendar Events/2027-01-30 Group Leader Collaboration|January 30 Collaboration]].
 - **Needs Russ:** any spending, because the ministry's spending threshold is undefined ([[00 Dashboard/Open Decisions#Spending and Facility-Commitment Threshold|Open Decisions]]); any thanks or prayer from the stage on a Sunday; and anything that could be read as commissioning, which is still open under [[00 Dashboard/Staff Decision Brief#PRO-029 — Leader Training, Assignment, and Commissioning Plan|PRO-029]]. These are gathered as [[00 Dashboard/Staff Decision Brief#PRO-034 — Fall 2026 Leader Appreciation|PRO-034]].

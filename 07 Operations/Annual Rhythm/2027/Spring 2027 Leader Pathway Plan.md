@@ -4,7 +4,7 @@ From [[07 Operations/Annual Rhythm/2027/Spring 2027|Spring 2027]] and [[07 Opera
 
 ## Document Status
 
-**Draft working plan, prepared December 16, 2026 at Paul's request. Nothing here is approved except the invitation timing:** on December 16 Paul decided the spring invitation to Fall leaders goes out in the January 2 newsletter, not before Christmas. Paul asked for a plan to reconnect with Fall 2026 leaders about continuing in the spring, to hold Group Leader Conversations with prospective leaders in January, and to have Planning Center workflows and Groups OS views ready for that work before the February 7, 2027 Spring Group Launch.
+**Draft working plan, prepared December 16, 2026 at Paul's request.** The direction behind it is approved: Russ approved renewal conversations with Fall leaders, January Group Leader Conversations, and preparing Planning Center and Groups OS tools for them at the December 7 staff meeting, as Paul reported ([[08 Archive/Decisions/Decision History#DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations|DEC-096]]). The spring invitation goes to every Fall leader in the January 2 newsletter (DEC-097). Everything else in this plan, including the Planning Center specs, the timeline targets, and the answer-by date, is a proposal. Paul asked for a plan to reconnect with Fall 2026 leaders about continuing in the spring, to hold Group Leader Conversations with prospective leaders in January, and to have Planning Center workflows and Groups OS views ready for that work before the February 7, 2027 Spring Group Launch.
 
 - **Confirmed** dates and requirements are cited to their decision or workflow.
 - *(Suggestion)* marks a planning proposal with no decision behind it.

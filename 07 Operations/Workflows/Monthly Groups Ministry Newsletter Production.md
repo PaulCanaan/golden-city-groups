@@ -4,7 +4,7 @@
 
 Working procedure for the [[06 Resources/Leader Development/Monthly Groups Ministry Newsletter|monthly leader newsletter]] under DEC-093. Paul owns the issue and delivery. Send on the first Saturday at 8:00 a.m. Mountain Time once the issue and Planning Center audience are confirmed. Use the existing [[07 Operations/Workflows/Ministry Communication Workflow|Ministry Communication Workflow]] for delivery.
 
-**Added December 16, 2026:** the review deadline one week before each send is Paul's direction. The rest of the production timeline, the Planning Center scheduling steps, and the pastoral-review question below are working proposals for Paul. Russ's preview preference is not yet recorded.
+**Added December 16, 2026:** the review deadline one week before each send is approved direction (DEC-097, December 7 staff meeting, as Paul reported). The rest of the production timeline, the Planning Center scheduling steps, and the pastoral-review question below are working proposals for Paul. Russ's preview preference is not yet recorded.
 
 ## Production Timeline
 
@@ -21,7 +21,7 @@ Count back from each first-Saturday send. The dates for each 2027 issue are in t
 | Saturday, 8:00 a.m. MT | Planning Center | The scheduled email sends. |
 | The following week | Paul | Record the send and any follow-up in the issue note. |
 
-Paul set the one-week review deadline on December 16, 2026. Holiday weeks may compress the drafting and scheduling steps, but keep the review deadline and the audience check.
+The one-week review deadline was approved at the December 7 staff meeting and supplied by Paul on December 16, 2026 (DEC-097). Holiday weeks may compress the drafting and scheduling steps, but keep the review deadline and the audience check.
 
 ## Pastoral Review
 

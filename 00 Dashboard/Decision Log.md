@@ -14,6 +14,7 @@ This is the canonical chronological register for Groups Ministry decisions. It r
 - The September 30 follow-up meeting minutes are preserved in [[08 Archive/Decisions/2026-09-30 Follow-Up Meeting Minutes|2026-09-30 Follow-Up Meeting Minutes]].
 - The October 19 staff meeting minutes are preserved in [[08 Archive/Decisions/2026-10-19 Staff Meeting Minutes|2026-10-19 Staff Meeting Minutes]].
 - The October 26 staff meeting minutes are preserved in [[08 Archive/Decisions/2026-10-26 Staff Meeting Minutes|2026-10-26 Staff Meeting Minutes]] (DEC-079–085).
+- The December 7 staff meeting decisions, as Paul reported them on December 16, are preserved in [[08 Archive/Decisions/2026-12-07 Staff Meeting Minutes|2026-12-07 Staff Meeting Minutes]] (DEC-095–097).
 - Meeting-ready proposals are developed in [[Staff Decision Brief|Staff Decision Brief]].
 
 An item is not governing merely because it appears in the staff brief. Record confirmed direction from the responsible authority here and preserve the full record in Decision History. For operational direction within DEC-021, record Paul as the source. Retained matters require the applicable pastoral approval.
@@ -142,6 +143,9 @@ Each decision receives one primary domain for navigation. A domain does not chan
 | DEC-092 | [[08 Archive/Decisions/Decision History#DEC-092 — Leader Acknowledgements for Group Readiness\|Leader Acknowledgements for Group Readiness]] | Confirmed implementation of existing agreement and guide direction | 2026-11-23 | Safety & Care | — | — | Paul (preparation and verification) |
 | DEC-093 | [[08 Archive/Decisions/Decision History#DEC-093 — Monthly Groups Ministry Newsletter\|Monthly Groups Ministry Newsletter]] | Confirmed development direction. First-Saturday 8:00 a.m. MT send rhythm established. | 2026-11-23 | Communication | — | — | Paul |
 | DEC-094 | [[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring\|Run Club Paused until Spring]] | Confirmed as reported by Paul from Run Club's leader, who agreed it with Russ; card stays up marked Relaunching in Spring 2027; date open | 2026-12-01 | City Groups | DEC-065 (Run Club active status only) | — | Paul (listings); Russ and Jeremy (spring return) |
+| DEC-095 | [[08 Archive/Decisions/Decision History#DEC-095 — Fall 2026 Leader Appreciation\|Fall 2026 Leader Appreciation]] | Confirmed direction as reported by Paul; specific steps and spending open (PRO-034) | 2026-12-07 | Leadership | — | — | Paul |
+| DEC-096 | [[08 Archive/Decisions/Decision History#DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations\|Spring 2027 Leader Renewal and January Leader Conversations]] | Confirmed direction as reported by Paul; workflow design, dispositions, and appointments open | 2026-12-07 | Leadership | — | — | Paul; Russ (appointments and readiness) |
+| DEC-097 | [[08 Archive/Decisions/Decision History#DEC-097 — Groups Ministry Newsletter Begins in 2027\|Groups Ministry Newsletter Begins in 2027]] | Confirmed as reported by Paul; first send January 2, 2027 | 2026-12-07 | Communication | — | — | Paul |
 
 ## Open Decisions
 

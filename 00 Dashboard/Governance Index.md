@@ -41,6 +41,8 @@ The primary-domain taxonomy and metadata rules are documented in the [[Decision 
 - [[08 Archive/Decisions/Decision History#DEC-045 — CoJourner Group-Leader Training Architecture|DEC-045 — CoJourner Group-Leader Training Architecture]]
 - [[08 Archive/Decisions/Decision History#DEC-090 — Spring Leader Equipping and CoJourner Resource Development|DEC-090 — Spring Leader Equipping and CoJourner Resource Development]]
 - [[08 Archive/Decisions/Decision History#DEC-091 — Congregational Leader Interest after the First Launch|DEC-091 — Congregational Leader Interest after the First Launch]]
+- [[08 Archive/Decisions/Decision History#DEC-095 — Fall 2026 Leader Appreciation|DEC-095 — Fall 2026 Leader Appreciation]]
+- [[08 Archive/Decisions/Decision History#DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations|DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations]]
 - [[08 Archive/Decisions/Decision History#DEC-056 — Group Leader Collaborations|DEC-056 — Group Leader Collaborations]]
 - [[08 Archive/Decisions/Decision History#DEC-061 — Uneven Group Dynamics Are Normal|DEC-061 — Uneven Group Dynamics Are Normal]]
 - [[08 Archive/Decisions/Decision History#DEC-063 — City Group and Collective Leader Guides|DEC-063 — City Group and Collective Leader Guides]]
@@ -100,6 +102,7 @@ The primary-domain taxonomy and metadata rules are documented in the [[Decision 
 - [[08 Archive/Decisions/Decision History#DEC-072 — Groups Resources Page|DEC-072 — Groups Resources Page]]
 - [[08 Archive/Decisions/Decision History#DEC-073 — Email as the Primary Participant Channel|DEC-073 — Email as the Primary Participant Channel]]
 - [[08 Archive/Decisions/Decision History#DEC-093 — Monthly Groups Ministry Newsletter|DEC-093 — Monthly Groups Ministry Newsletter]]
+- [[08 Archive/Decisions/Decision History#DEC-097 — Groups Ministry Newsletter Begins in 2027|DEC-097 — Groups Ministry Newsletter Begins in 2027]]
 - [[08 Archive/Decisions/Decision History#DEC-074 — Standing Lobby Table Cards|DEC-074 — Standing Lobby Table Cards]]
 
 ### Technology & Systems
@@ -191,16 +194,20 @@ DEC-039 and DEC-063.
 
 ## Recent Decisions
 
-1. [[08 Archive/Decisions/Decision History#DEC-093 — Monthly Groups Ministry Newsletter|DEC-093 — Monthly Groups Ministry Newsletter]]
-2. [[08 Archive/Decisions/Decision History#DEC-092 — Leader Acknowledgements for Group Readiness|DEC-092 — Leader Acknowledgements for Group Readiness]]
-3. [[08 Archive/Decisions/Decision History#DEC-091 — Congregational Leader Interest after the First Launch|DEC-091 — Congregational Leader Interest after the First Launch]]
-4. [[08 Archive/Decisions/Decision History#DEC-090 — Spring Leader Equipping and CoJourner Resource Development|DEC-090 — Spring Leader Equipping and CoJourner Resource Development]]
-5. [[08 Archive/Decisions/Decision History#DEC-089 — Seasonal Formation and Spring 2027 Flexibility|DEC-089 — Seasonal Formation and Spring 2027 Flexibility]]
-6. [[08 Archive/Decisions/Decision History#DEC-088 — Fall 2027 Freedom Class Leader Pilot|DEC-088 — Fall 2027 Freedom Class Leader Pilot]]
-7. [[08 Archive/Decisions/Decision History#DEC-087 — Spring 2027 Group Launch and Leader Collaboration|DEC-087 — Spring 2027 Group Launch and Leader Collaboration]]
-8. [[08 Archive/Decisions/Decision History#DEC-086 — Collaborations Three Times a Year|DEC-086 — Collaborations Three Times a Year]]
-9. [[08 Archive/Decisions/Decision History#DEC-085 — Lighter Teaching in Collective Study Blocks|DEC-085 — Lighter Teaching in Collective Study Blocks]]
-10. [[08 Archive/Decisions/Decision History#DEC-084 — Ministry Review of Chosen Group Material|DEC-084 — Ministry Review of Chosen Group Material]]
+1. [[08 Archive/Decisions/Decision History#DEC-097 — Groups Ministry Newsletter Begins in 2027|DEC-097 — Groups Ministry Newsletter Begins in 2027]]
+2. [[08 Archive/Decisions/Decision History#DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations|DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations]]
+3. [[08 Archive/Decisions/Decision History#DEC-095 — Fall 2026 Leader Appreciation|DEC-095 — Fall 2026 Leader Appreciation]]
+4. [[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094 — Run Club Paused until Spring]]
+5. [[08 Archive/Decisions/Decision History#DEC-093 — Monthly Groups Ministry Newsletter|DEC-093 — Monthly Groups Ministry Newsletter]]
+6. [[08 Archive/Decisions/Decision History#DEC-092 — Leader Acknowledgements for Group Readiness|DEC-092 — Leader Acknowledgements for Group Readiness]]
+7. [[08 Archive/Decisions/Decision History#DEC-091 — Congregational Leader Interest after the First Launch|DEC-091 — Congregational Leader Interest after the First Launch]]
+8. [[08 Archive/Decisions/Decision History#DEC-090 — Spring Leader Equipping and CoJourner Resource Development|DEC-090 — Spring Leader Equipping and CoJourner Resource Development]]
+9. [[08 Archive/Decisions/Decision History#DEC-089 — Seasonal Formation and Spring 2027 Flexibility|DEC-089 — Seasonal Formation and Spring 2027 Flexibility]]
+10. [[08 Archive/Decisions/Decision History#DEC-088 — Fall 2027 Freedom Class Leader Pilot|DEC-088 — Fall 2027 Freedom Class Leader Pilot]]
+11. [[08 Archive/Decisions/Decision History#DEC-087 — Spring 2027 Group Launch and Leader Collaboration|DEC-087 — Spring 2027 Group Launch and Leader Collaboration]]
+12. [[08 Archive/Decisions/Decision History#DEC-086 — Collaborations Three Times a Year|DEC-086 — Collaborations Three Times a Year]]
+13. [[08 Archive/Decisions/Decision History#DEC-085 — Lighter Teaching in Collective Study Blocks|DEC-085 — Lighter Teaching in Collective Study Blocks]]
+14. [[08 Archive/Decisions/Decision History#DEC-084 — Ministry Review of Chosen Group Material|DEC-084 — Ministry Review of Chosen Group Material]]
 
 ## Supersession Map
 

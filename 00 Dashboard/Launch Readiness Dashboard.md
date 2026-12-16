@@ -8,7 +8,7 @@ Use this checklist for the current semester launch. Paul coordinates preparation
 
 | Milestone | Confirmed or planned timing | Owner and next action |
 |---|---|---|
-| Seasonal handoff | December 7 biweekly review | Paul and Russ confirm which offerings continue, change, pause, or close. Carry open items in BWR-042 and BWR-045. |
+| Seasonal handoff | December 7 staff meeting set the direction (DEC-095–097); no December 7 review report exists. Dispositions carry to the December 21 review | Paul and Russ confirm which offerings continue, change, pause, or close. Leader renewal answers feed this (DEC-096; BWR-050). Carry open items in BWR-042 and BWR-045. |
 | Launch promotion | About two weeks before February 7 (around January 24, planning estimate) at church or on social media (DEC-087) | Russ confirms date and channel. Paul confirms which offerings and signup routes are cleared before promotion. This milestone is expected before the Collaboration. |
 | [[07 Operations/Calendar Events/2027-01-30 Group Leader Collaboration\|Group Leader Collaboration]] | Saturday, January 30, 2027 | Paul prepares spring vision and CoJourner equipping (DEC-090). Confirm the facilitator, agenda, time, venue, and timing of the four-session cohort with Russ (BWR-019, BWR-045). |
 | [[07 Operations/Calendar Events/Spring 2027 Launch Day\|Spring Group Launch]] | Sunday, February 7, 2027 | Paul coordinates the launch. Confirm each offering's approved launch and first gathering plans. |
