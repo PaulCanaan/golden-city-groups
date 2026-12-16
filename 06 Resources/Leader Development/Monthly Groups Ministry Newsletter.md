@@ -22,14 +22,14 @@ Leaders give themselves to others week after week. The newsletter is one way the
 
 ### First issue
 
-**First send: Saturday, January 2, 2027 (Paul confirmed December 16, 2026).** Its draft is ready for Paul's review: [[06 Resources/Leader Development/2027-01-02 Groups Ministry Newsletter|2027-01-02 Groups Ministry Newsletter]]. It thanks leaders for the fall, invites groups into the church's January season of prayer and fasting once the dates are confirmed, and asks leaders to hold January 30 for the Collaboration. A January start gives leaders one ordinary issue before the February 6 launch issue carries the heavier orientation.
+**First send: Saturday, January 2, 2027 (Paul confirmed December 16, 2026).** Its draft is ready for Paul's review: [[06 Resources/Leader Development/2027-01-02 Groups Ministry Newsletter|2027-01-02 Groups Ministry Newsletter]]. It thanks leaders for the fall, carries the spring invitation to every Fall leader (Paul, December 16, 2026; no renewal invitations go out before Christmas), invites groups into the church's January season of prayer and fasting once the dates are confirmed, and asks leaders to hold January 30 for the Collaboration. Its review deadline is December 26. A January start gives leaders one ordinary issue before the February 6 launch issue carries the heavier orientation.
 
 **Fallback.** If the holidays make January 2 unworkable, the February 6 launch issue becomes the first issue. Leaders then hear about January 30 only through the chat and personal conversations, so Paul would send a short Collaboration save-the-date email in early January instead. Paul chooses.
 
 ### Audience
 
 - **Source.** Planning Center People list *Current Group Leaders* (auto-refreshing; 15 people when it last refreshed on December 1, 2026). Paul verifies the list's rules match the leaders currently serving before each send. Counts only are recorded here.
-- **January 2 issue.** Fall 2026 leaders who are still serving, including those still deciding about spring.
+- **January 2 issue.** Every Fall 2026 leader, since it carries the spring invitation and the thanks for the season.
 - **February 6 issue onward.** Leaders confirmed for Spring 2027 under the existing appointment and readiness path. Refresh the list after spring assignments are recorded in Planning Center. Leaders who step away after the fall can receive a personal thank-you from Paul rather than continuing to receive the newsletter.
 - **Not included.** Applicants, people being interviewed in January, and participant lists. An interview or a list membership is not appointment.
 - **Russ.** Confirm whether Russ receives each issue as a leader on the list or as a copy.
