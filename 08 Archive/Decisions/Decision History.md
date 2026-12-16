@@ -1139,6 +1139,28 @@ The open questions below originated in the July 27, 2026 snapshot; their statuse
 - **Implications:** Implements DEC-093. Use the [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production|production workflow]] and the [[06 Resources/Leader Development/2027-01-02 Groups Ministry Newsletter|January 2 issue]]. The spring invitation in that issue starts the renewal conversations under DEC-096.
 - **Boundary:** Pastoral review of any marked content follows DEC-021. The invitation asks leaders to talk about spring; it does not assign or appoint them.
 
+### DEC-098 — Spring 2027 Bible Club Class, How God Became King
+
+- **Decision:** Paul opens a new Bible Club class for the Spring 2027 semester. The class gathers weekly to watch *The Chosen* Season 6, and participants read N. T. Wright's *How God Became King* through the week. The class is named after the book.
+- **Status:** Confirmed as reported by Paul. The exact class name, start date, schedule, venue, viewing arrangements, and final readiness remain open.
+- **Date and approver:** December 7, 2026. Russ approved at the staff meeting, as Paul reported on December 16, 2026.
+- **Domain:** Curriculum
+- **Owner:** Paul leads the class.
+- **Evidence:** Paul's December 16 message ([[08 Archive/Decisions/2026-12-07 Staff Meeting Minutes#4 — Spring 2027 Bible Club Class|minutes, item 4]]). Paul wrote the title as *When God Becomes King*; the published title is *How God Became King: The Forgotten Story of the Gospels* (HarperOne, 2012). Paul confirms the class name.
+- **Implications:** Implements DEC-089's lighter spring class that helps people learn about Jesus, within the 16-week window. Classes develop under Bible Clubs (DEC-034). See the [[04 Classes/Curriculum/How God Became King|class page]] and its row on the [[00 Dashboard/Launch Readiness Dashboard|Launch Readiness Dashboard]].
+- **Boundary:** Final readiness under DEC-021 is still required before listing or promotion. *The Chosen* Season 6 streams on Prime Video, and its finale is planned as a spring 2027 theatrical release; confirm group-viewing permission and how the class will see each episode. This record does not decide whether the class is facilitator-led or teacher-led.
+
+### DEC-099 — Fall 2027 Bible Club Classes
+
+- **Decision:** In Fall 2027, Paul leads a new class, *Covenant, Kingdom, and People of God*. *Planted.* returns as the recurring fall class, with Michael and Sarah planned to lead it.
+- **Status:** Confirmed as reported by Paul. Paul wrote "Fall 2026" for the Covenant class; it is recorded as Fall 2027 until he confirms. Michael and Sarah's leadership is still being planned.
+- **Date and approver:** December 7, 2026. Russ approved at the staff meeting, as Paul reported on December 16, 2026.
+- **Domain:** Curriculum
+- **Owner:** Paul (Covenant class and Planted. planning).
+- **Evidence:** Paul's December 16 message ([[08 Archive/Decisions/2026-12-07 Staff Meeting Minutes#5 — Fall 2027 Bible Club Classes|minutes, item 5]]).
+- **Implications:** Settles DEC-089's fall and winter option for the Covenant study as a Fall 2027 class. *Planted.* keeps its annual fall place (DEC-054); its Fall 2027 run is *Planted.* 2027 (DEC-070). See [[07 Operations/Annual Rhythm/2027/Fall 2027|Fall 2027]].
+- **Boundary:** Planned leadership is not an appointment. Michael and Sarah's appointment follows DEC-027, their preparation and acknowledgements follow DEC-092, and each class's readiness follows DEC-021. The Covenant study's curriculum review, length, schedule, and venue remain open.
+
 ## Open Questions
 
 The open questions below originated in the July 27, 2026 snapshot; their statuses may note later resolution. The current decision queue is maintained in [[00 Dashboard/Staff Decision Brief|Staff Decision Brief]].

@@ -88,6 +88,8 @@ The primary-domain taxonomy and metadata rules are documented in the [[Decision 
 - [[08 Archive/Decisions/Decision History#DEC-067 — Collective Resource Development and Galatians Course Plan|DEC-067 — Collective Resource Development and Galatians Course Plan]]
 - [[08 Archive/Decisions/Decision History#DEC-071 — Groups Resource Design Standard|DEC-071 — Groups Resource Design Standard]]
 - [[08 Archive/Decisions/Decision History#DEC-076 — Collective Gathering Flow, Six-Session Galatians, and Two-Page Handouts|DEC-076 — Collective Gathering Flow, Six-Session Galatians, and Two-Page Handouts]]
+- [[08 Archive/Decisions/Decision History#DEC-098 — Spring 2027 Bible Club Class, How God Became King|DEC-098 — Spring 2027 Bible Club Class, How God Became King]]
+- [[08 Archive/Decisions/Decision History#DEC-099 — Fall 2027 Bible Club Classes|DEC-099 — Fall 2027 Bible Club Classes]]
 
 ### Communication
 
@@ -191,23 +193,26 @@ DEC-039 and DEC-063.
 - [[08 Archive/Decisions/Decision History#DEC-044 — Intended Collective Leadership Structure|DEC-044]] — Women's co-lead superseded by DEC-069.
 - [[08 Archive/Decisions/Decision History#DEC-066 — Fall 2026 Open Groups Schedule Updates|DEC-066]] — Westminster area corrected by DEC-068.
 - [[08 Archive/Decisions/Decision History#DEC-077 — GCC Group Leader Agreement|DEC-077]] — Policy 11 fundraising wording amended by DEC-078.
+- [[08 Archive/Decisions/Decision History#DEC-089 — Seasonal Formation and Spring 2027 Flexibility|DEC-089]] — Covenant study placement set as a Fall 2027 class by DEC-099.
 
 ## Recent Decisions
 
-1. [[08 Archive/Decisions/Decision History#DEC-097 — Groups Ministry Newsletter Begins in 2027|DEC-097 — Groups Ministry Newsletter Begins in 2027]]
-2. [[08 Archive/Decisions/Decision History#DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations|DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations]]
-3. [[08 Archive/Decisions/Decision History#DEC-095 — Fall 2026 Leader Appreciation|DEC-095 — Fall 2026 Leader Appreciation]]
-4. [[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094 — Run Club Paused until Spring]]
-5. [[08 Archive/Decisions/Decision History#DEC-093 — Monthly Groups Ministry Newsletter|DEC-093 — Monthly Groups Ministry Newsletter]]
-6. [[08 Archive/Decisions/Decision History#DEC-092 — Leader Acknowledgements for Group Readiness|DEC-092 — Leader Acknowledgements for Group Readiness]]
-7. [[08 Archive/Decisions/Decision History#DEC-091 — Congregational Leader Interest after the First Launch|DEC-091 — Congregational Leader Interest after the First Launch]]
-8. [[08 Archive/Decisions/Decision History#DEC-090 — Spring Leader Equipping and CoJourner Resource Development|DEC-090 — Spring Leader Equipping and CoJourner Resource Development]]
-9. [[08 Archive/Decisions/Decision History#DEC-089 — Seasonal Formation and Spring 2027 Flexibility|DEC-089 — Seasonal Formation and Spring 2027 Flexibility]]
-10. [[08 Archive/Decisions/Decision History#DEC-088 — Fall 2027 Freedom Class Leader Pilot|DEC-088 — Fall 2027 Freedom Class Leader Pilot]]
-11. [[08 Archive/Decisions/Decision History#DEC-087 — Spring 2027 Group Launch and Leader Collaboration|DEC-087 — Spring 2027 Group Launch and Leader Collaboration]]
-12. [[08 Archive/Decisions/Decision History#DEC-086 — Collaborations Three Times a Year|DEC-086 — Collaborations Three Times a Year]]
-13. [[08 Archive/Decisions/Decision History#DEC-085 — Lighter Teaching in Collective Study Blocks|DEC-085 — Lighter Teaching in Collective Study Blocks]]
-14. [[08 Archive/Decisions/Decision History#DEC-084 — Ministry Review of Chosen Group Material|DEC-084 — Ministry Review of Chosen Group Material]]
+1. [[08 Archive/Decisions/Decision History#DEC-099 — Fall 2027 Bible Club Classes|DEC-099 — Fall 2027 Bible Club Classes]]
+2. [[08 Archive/Decisions/Decision History#DEC-098 — Spring 2027 Bible Club Class, How God Became King|DEC-098 — Spring 2027 Bible Club Class, How God Became King]]
+3. [[08 Archive/Decisions/Decision History#DEC-097 — Groups Ministry Newsletter Begins in 2027|DEC-097 — Groups Ministry Newsletter Begins in 2027]]
+4. [[08 Archive/Decisions/Decision History#DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations|DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations]]
+5. [[08 Archive/Decisions/Decision History#DEC-095 — Fall 2026 Leader Appreciation|DEC-095 — Fall 2026 Leader Appreciation]]
+6. [[08 Archive/Decisions/Decision History#DEC-094 — Run Club Paused until Spring|DEC-094 — Run Club Paused until Spring]]
+7. [[08 Archive/Decisions/Decision History#DEC-093 — Monthly Groups Ministry Newsletter|DEC-093 — Monthly Groups Ministry Newsletter]]
+8. [[08 Archive/Decisions/Decision History#DEC-092 — Leader Acknowledgements for Group Readiness|DEC-092 — Leader Acknowledgements for Group Readiness]]
+9. [[08 Archive/Decisions/Decision History#DEC-091 — Congregational Leader Interest after the First Launch|DEC-091 — Congregational Leader Interest after the First Launch]]
+10. [[08 Archive/Decisions/Decision History#DEC-090 — Spring Leader Equipping and CoJourner Resource Development|DEC-090 — Spring Leader Equipping and CoJourner Resource Development]]
+11. [[08 Archive/Decisions/Decision History#DEC-089 — Seasonal Formation and Spring 2027 Flexibility|DEC-089 — Seasonal Formation and Spring 2027 Flexibility]]
+12. [[08 Archive/Decisions/Decision History#DEC-088 — Fall 2027 Freedom Class Leader Pilot|DEC-088 — Fall 2027 Freedom Class Leader Pilot]]
+13. [[08 Archive/Decisions/Decision History#DEC-087 — Spring 2027 Group Launch and Leader Collaboration|DEC-087 — Spring 2027 Group Launch and Leader Collaboration]]
+14. [[08 Archive/Decisions/Decision History#DEC-086 — Collaborations Three Times a Year|DEC-086 — Collaborations Three Times a Year]]
+15. [[08 Archive/Decisions/Decision History#DEC-085 — Lighter Teaching in Collective Study Blocks|DEC-085 — Lighter Teaching in Collective Study Blocks]]
+16. [[08 Archive/Decisions/Decision History#DEC-084 — Ministry Review of Chosen Group Material|DEC-084 — Ministry Review of Chosen Group Material]]
 
 ## Supersession Map
 
