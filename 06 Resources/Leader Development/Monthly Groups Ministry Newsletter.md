@@ -30,8 +30,8 @@ Leaders give themselves to others week after week. The newsletter is one way the
 
 - **Source.** Planning Center People list *Current Group Leaders* (auto-refreshing; 15 people when it last refreshed on December 1, 2026). Paul verifies the list's rules match the leaders currently serving before each send. Counts only are recorded here.
 - **January 2 issue.** Every Fall 2026 leader, since it carries the spring invitation and the thanks for the season.
-- **February 6 issue onward.** Leaders confirmed for Spring 2027 under the existing appointment and readiness path. Refresh the list after spring assignments are recorded in Planning Center. Leaders who step away after the fall can receive a personal thank-you from Paul rather than continuing to receive the newsletter.
-- **Not included.** Applicants, people being interviewed in January, and participant lists. An interview or a list membership is not appointment.
+- **February 6 issue onward.** Current and future group leaders, using the *Current and Future Group Leaders* list (DEC-100, Paul, December 16, 2026; see [[#Audience List|Audience List]]). Current leaders are those serving in Spring 2027 under the existing appointment and readiness path. Future leaders are people Paul has had a first conversation with. Leaders who step away after the fall can receive a personal thank-you from Paul rather than continuing to receive the newsletter.
+- **Not included.** Applicants who have not yet had a first conversation with Paul, and participant lists. Receiving the newsletter, an interview, or a list membership is not appointment.
 - **Russ.** Confirm whether Russ receives each issue as a leader on the list or as a copy.
 
 ### How it relates to the Weekly Recap and the resources library
