@@ -35,13 +35,13 @@ Paul separately confirmed on December 16 that the first issue sends Saturday, Ja
 
 ## 4 — Spring 2027 Bible Club Class
 
-Paul opens a new class for the Spring 2027 semester. The class gathers every week to watch *The Chosen* Season 6, and participants read N. T. Wright's book through the week. The class is named after the book. Paul wrote the title as *When God Becomes King*; Wright's book is published as *How God Became King: The Forgotten Story of the Gospels* (2012). The record uses the published title until Paul confirms the class name.
+Paul opens a new class for the Spring 2027 semester. The class gathers every week to watch *The Chosen* Season 6, and participants read N. T. Wright's book through the week. The class is named after the book. Paul wrote the title as *When God Becomes King*; Wright's book is published as *How God Became King: The Forgotten Story of the Gospels* (2012). Paul confirmed on December 16 that the class is named *How God Became King*.
 
 **Decision:** DEC-098, implementing DEC-089's lighter spring class.
 
 ## 5 — Fall 2027 Bible Club Classes
 
-- A new class, *Covenant, Kingdom, and People of God*, led by Paul. Paul wrote "Fall 2026"; that semester is ending, so this is recorded as Fall 2027 until Paul confirms.
+- A new class, *Covenant, Kingdom, and People of God*, led by Paul. Paul first wrote "Fall 2026" and confirmed Fall 2027 on December 16.
 - *Planted.* returns in 2027 as the recurring class (DEC-054). Michael and Sarah are planned to lead it. Paul said this is still being planned, so their leadership is a plan, not an appointment.
 
 **Decision:** DEC-099.

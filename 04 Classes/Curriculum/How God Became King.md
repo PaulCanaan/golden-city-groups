@@ -4,7 +4,7 @@ From [[04 Classes/Curriculum/Curriculum Overview|Curriculum Overview]]
 
 ## Document Status
 
-**Approved direction; class name, schedule, and readiness open.** Russ approved this Spring 2027 class at the December 7 staff meeting, as Paul reported on December 16, 2026 ([[08 Archive/Decisions/Decision History#DEC-098 — Spring 2027 Bible Club Class, How God Became King|DEC-098]]). Paul leads it. The class is named after N. T. Wright's book. Paul wrote the title as *When God Becomes King*; the published title is *How God Became King: The Forgotten Story of the Gospels* (HarperOne, 2012). **Paul confirms the class name.**
+**Approved direction; schedule and readiness open.** Russ approved this Spring 2027 class at the December 7 staff meeting, as Paul reported on December 16, 2026 ([[08 Archive/Decisions/Decision History#DEC-098 — Spring 2027 Bible Club Class, How God Became King|DEC-098]]). Paul leads it. The class is named after N. T. Wright's book. Paul wrote the title as *When God Becomes King*; the published title is *How God Became King: The Forgotten Story of the Gospels* (HarperOne, 2012). Paul confirmed on December 16 that the class is named *How God Became King*.
 
 Nothing on this page makes the class ready to list or promote. Russ or his designated pastor gives final readiness approval (DEC-021).
 
@@ -29,7 +29,6 @@ Spring is meant to be lighter and to help people learn about Jesus (DEC-089). *T
 
 | Item | Owner | Note |
 |---|---|---|
-| Final class name | Paul | Confirm the book title used in the name. |
 | Start date, weekly day and time, length, venue | Paul | *(Suggestion)* Set at the December 21 or January 4 review. |
 | Viewing arrangements | Paul | *The Chosen* Season 6 streams on Prime Video (six episodes released November 15 to December 6, 2026). Its finale is planned as a separate spring 2027 theatrical release. Confirm how the class watches each episode and any group-viewing permission. |
 | Reading plan | Paul | Match chapters to the weekly episodes; confirm participants can get the book. |

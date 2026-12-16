@@ -1142,18 +1142,18 @@ The open questions below originated in the July 27, 2026 snapshot; their statuse
 ### DEC-098 — Spring 2027 Bible Club Class, How God Became King
 
 - **Decision:** Paul opens a new Bible Club class for the Spring 2027 semester. The class gathers weekly to watch *The Chosen* Season 6, and participants read N. T. Wright's *How God Became King* through the week. The class is named after the book.
-- **Status:** Confirmed as reported by Paul. The exact class name, start date, schedule, venue, viewing arrangements, and final readiness remain open.
+- **Status:** Confirmed as reported by Paul. The class is named *How God Became King* (Paul confirmed December 16). The start date, schedule, venue, viewing arrangements, and final readiness remain open.
 - **Date and approver:** December 7, 2026. Russ approved at the staff meeting, as Paul reported on December 16, 2026.
 - **Domain:** Curriculum
 - **Owner:** Paul leads the class.
-- **Evidence:** Paul's December 16 message ([[08 Archive/Decisions/2026-12-07 Staff Meeting Minutes#4 — Spring 2027 Bible Club Class|minutes, item 4]]). Paul wrote the title as *When God Becomes King*; the published title is *How God Became King: The Forgotten Story of the Gospels* (HarperOne, 2012). Paul confirms the class name.
+- **Evidence:** Paul's December 16 message ([[08 Archive/Decisions/2026-12-07 Staff Meeting Minutes#4 — Spring 2027 Bible Club Class|minutes, item 4]]). Paul wrote the title as *When God Becomes King*; the published title is *How God Became King: The Forgotten Story of the Gospels* (HarperOne, 2012), and Paul confirmed on December 16 that the class is named after it.
 - **Implications:** Implements DEC-089's lighter spring class that helps people learn about Jesus, within the 16-week window. Classes develop under Bible Clubs (DEC-034). See the [[04 Classes/Curriculum/How God Became King|class page]] and its row on the [[00 Dashboard/Launch Readiness Dashboard|Launch Readiness Dashboard]].
 - **Boundary:** Final readiness under DEC-021 is still required before listing or promotion. *The Chosen* Season 6 streams on Prime Video, and its finale is planned as a spring 2027 theatrical release; confirm group-viewing permission and how the class will see each episode. This record does not decide whether the class is facilitator-led or teacher-led.
 
 ### DEC-099 — Fall 2027 Bible Club Classes
 
 - **Decision:** In Fall 2027, Paul leads a new class, *Covenant, Kingdom, and People of God*. *Planted.* returns as the recurring fall class, with Michael and Sarah planned to lead it.
-- **Status:** Confirmed as reported by Paul. Paul wrote "Fall 2026" for the Covenant class; it is recorded as Fall 2027 until he confirms. Michael and Sarah's leadership is still being planned.
+- **Status:** Confirmed as reported by Paul. Paul first wrote "Fall 2026" for the Covenant class and confirmed Fall 2027 on December 16. Michael and Sarah's leadership is still being planned.
 - **Date and approver:** December 7, 2026. Russ approved at the staff meeting, as Paul reported on December 16, 2026.
 - **Domain:** Curriculum
 - **Owner:** Paul (Covenant class and Planted. planning).

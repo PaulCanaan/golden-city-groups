@@ -146,8 +146,8 @@ Each decision receives one primary domain for navigation. A domain does not chan
 | DEC-095 | [[08 Archive/Decisions/Decision History#DEC-095 — Fall 2026 Leader Appreciation\|Fall 2026 Leader Appreciation]] | Confirmed direction as reported by Paul; specific steps and spending open (PRO-034) | 2026-12-07 | Leadership | — | — | Paul |
 | DEC-096 | [[08 Archive/Decisions/Decision History#DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations\|Spring 2027 Leader Renewal and January Leader Conversations]] | Confirmed direction as reported by Paul; workflow design, dispositions, and appointments open | 2026-12-07 | Leadership | — | — | Paul; Russ (appointments and readiness) |
 | DEC-097 | [[08 Archive/Decisions/Decision History#DEC-097 — Groups Ministry Newsletter Begins in 2027\|Groups Ministry Newsletter Begins in 2027]] | Confirmed as reported by Paul; first send January 2, 2027 | 2026-12-07 | Communication | — | — | Paul |
-| DEC-098 | [[08 Archive/Decisions/Decision History#DEC-098 — Spring 2027 Bible Club Class, How God Became King\|Spring 2027 Bible Club Class, How God Became King]] | Confirmed as reported by Paul; class name, schedule, venue, viewing arrangements, and readiness open | 2026-12-07 | Curriculum | — | — | Paul |
-| DEC-099 | [[08 Archive/Decisions/Decision History#DEC-099 — Fall 2027 Bible Club Classes\|Fall 2027 Bible Club Classes]] | Confirmed as reported by Paul; Planted. leaders tentative; season of the Covenant class to confirm | 2026-12-07 | Curriculum | DEC-089 (in part: Covenant placement) | — | Paul |
+| DEC-098 | [[08 Archive/Decisions/Decision History#DEC-098 — Spring 2027 Bible Club Class, How God Became King\|Spring 2027 Bible Club Class, How God Became King]] | Confirmed as reported by Paul; schedule, venue, viewing arrangements, and readiness open | 2026-12-07 | Curriculum | — | — | Paul |
+| DEC-099 | [[08 Archive/Decisions/Decision History#DEC-099 — Fall 2027 Bible Club Classes\|Fall 2027 Bible Club Classes]] | Confirmed as reported by Paul; Planted. leaders tentative | 2026-12-07 | Curriculum | DEC-089 (in part: Covenant placement) | — | Paul |
 
 ## Open Decisions
 
