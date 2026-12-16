@@ -4,7 +4,7 @@
 
 **Confirmed direction (DEC-093, November 23, 2026):** a monthly email for current group leaders, sent through Planning Center on the first Saturday at 8:00 a.m. Mountain Time, with church news, Groups & Classes news, and a short leader-equipping article.
 
-**Working plan (December 16, 2026, Under Review):** the 2027 start plan below, the production timeline in [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production|Newsletter Production]], and the [[06 Resources/Leader Development/2027-01-02 Groups Ministry Newsletter|January 2 draft issue]]. These are proposals for Paul's review. They do not record a send, an audience confirmation, or any direction from Russ.
+**Working plan (December 16, 2026, Under Review):** the 2027 start plan below, the production timeline in [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production|Newsletter Production]], and the [[06 Resources/Leader Development/2027-01-02 Groups Ministry Newsletter|January 2 draft issue]]. Paul confirmed the January 2 first send on December 16, 2026. The rest are proposals for Paul's review. They do not record a send, an audience confirmation, or any direction from Russ.
 
 **Not yet sent.** The vault holds no issue note for the December 5, 2026 slot, so this plan treats the first send as still ahead. Paul corrects this if an issue went out.
 
@@ -22,7 +22,7 @@ Leaders give themselves to others week after week. The newsletter is one way the
 
 ### First issue
 
-**Proposed first send: Saturday, January 2, 2027.** Its draft is ready for Paul's review: [[06 Resources/Leader Development/2027-01-02 Groups Ministry Newsletter|2027-01-02 Groups Ministry Newsletter]]. It thanks leaders for the fall, invites groups into the church's January season of prayer and fasting once the dates are confirmed, and asks leaders to hold January 30 for the Collaboration. A January start gives leaders one ordinary issue before the February 6 launch issue carries the heavier orientation.
+**First send: Saturday, January 2, 2027 (Paul confirmed December 16, 2026).** Its draft is ready for Paul's review: [[06 Resources/Leader Development/2027-01-02 Groups Ministry Newsletter|2027-01-02 Groups Ministry Newsletter]]. It thanks leaders for the fall, invites groups into the church's January season of prayer and fasting once the dates are confirmed, and asks leaders to hold January 30 for the Collaboration. A January start gives leaders one ordinary issue before the February 6 launch issue carries the heavier orientation.
 
 **Fallback.** If the holidays make January 2 unworkable, the February 6 launch issue becomes the first issue. Leaders then hear about January 30 only through the chat and personal conversations, so Paul would send a short Collaboration save-the-date email in early January instead. Paul chooses.
 
@@ -51,7 +51,6 @@ Everything else (content, timing, audience checks, delivery) sits with Paul unde
 
 ### Open questions
 
-- Paul confirms the first send date (January 2 or February 6).
 - Paul verifies the *Current Group Leaders* list rules and its sender and reply-to address.
 - Paul decides whether equipping articles go to the resources library.
 - Russ's preference on preview (above).
@@ -77,4 +76,4 @@ Use [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production#Chur
 
 ## Before the First Issue
 
-Paul confirms the first send date, reviews the draft, and verifies the *Current Group Leaders* audience in Planning Center before scheduling. BWR-047 carries this setup into the existing review.
+Paul confirmed January 2, 2027 as the first send on December 16, 2026. He reviews the draft and verifies the *Current Group Leaders* audience in Planning Center before scheduling. BWR-047 carries this setup into the existing review.

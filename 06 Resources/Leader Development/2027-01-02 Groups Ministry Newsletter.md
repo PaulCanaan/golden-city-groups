@@ -2,7 +2,7 @@
 
 - **Issue month** January 2027
 - **Focus** Thank leaders for the fall, invite groups into January prayer, and prepare leaders for spring.
-- **Planned send** Saturday, January 2, 2027 at 8:00 a.m. Mountain Time (proposed first issue)
+- **Planned send** Saturday, January 2, 2027 at 8:00 a.m. Mountain Time (first issue; Paul confirmed the date December 16, 2026)
 - **Status** Draft
 - **Paul's review** [Date and decision when received]
 - **Planning Center audience** *Current Group Leaders* list (15 people at its December 1, 2026 refresh). [Paul confirms it matches the leaders serving now, and whether Russ receives it as a leader or a copy.]
@@ -57,7 +57,7 @@ Thank you for leading with me. I'm praying for you.
 
 ## Review Checklist
 
-- [ ] Paul confirms January 2 as the first send.
+- [x] Paul confirmed January 2 as the first send (December 16, 2026).
 - [ ] Prayer and fasting dates come from an official source, and nothing is attributed to Russ that he did not say.
 - [ ] Collaboration time and venue are confirmed or left as "coming soon."
 - [ ] Philippians 1:3–6 matches the CSB.
