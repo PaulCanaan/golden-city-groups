@@ -80,14 +80,7 @@ DEC-093 set the audience as current leaders, and the January 2, 2027 issue goes 
 
 From the February issue the audience is **current and future** group leaders (DEC-100, Paul, December 16, 2026). A future leader is someone Paul has had a first conversation with: an open Small Group Leader Application card at Interviewed or later, or an open Leader Development & Multiplication card at In the Pathway or later. Applicants who have not yet talked with Paul stay out.
 
-Build steps (the Planning Center connector cannot create lists, so Paul builds this in the browser):
-
-1. In People, open **Lists**, open *Current Group Leaders*, and choose **Actions → Duplicate**. Duplicating copies the rules without changing the original.
-2. Rename the copy `Current and Future Group Leaders`.
-3. On **Rules**, add a rule: Workflows, people with an **active** card in *Small Group Leader Application*, at **Interviewed**, **Attended Training**, or **Small Group Launched**. Add a second rule the same way for *Leader Development & Multiplication* at **In the Pathway**, **Apprentice Identified**, or **New Group Planned**. Planning Center's condition wording may differ slightly; choose the condition for an active card in a workflow at a step.
-4. Set the list to match **any** rule, so current leaders and future leaders both appear. Save and check the count against 15 current leaders plus the open prospect cards.
-5. On **Settings**, turn on auto-refresh (nightly, or at least the week of each send) and set the category to match the other Groups lists. Do not build this as a list of lists: Planning Center warns that a list referencing another list should not auto-refresh.
-6. Use this list from the February 6 issue. Record its ID here.
+The list *Current and Future Group Leaders* is not built yet. Its exact rules, settings, and read-back checks are in the [[07 Operations/Annual Rhythm/2027/Spring 2027 Planning Center Construction Plan|Spring 2027 Planning Center Construction Plan]]. Use it from the February 6 issue and record its ID here.
 
 ## Before the First Issue
 
