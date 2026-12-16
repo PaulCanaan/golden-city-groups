@@ -5,8 +5,8 @@ message_title: "The Promise"
 series: "Search and Rescue"
 week: 2
 passage: "Ezekiel 34:11–16; John 10:11–16"
-status: Approved
-posted:
+status: Posted
+posted: 2026-12-15
 public_publication_approved: 2026-12-15
 ---
 
