@@ -1094,7 +1094,7 @@ The open questions below originated in the July 27, 2026 snapshot; their statuse
 - **Implications:** Use the [[06 Resources/Leader Development/Monthly Groups Ministry Newsletter|newsletter planning note]] to capture ideas and the [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production|production workflow]] for drafts. BWR-047 carries the first-issue setup.
 - **Implementation direction from Paul:** Use the first Saturday at 8:00 a.m. Mountain Time for the monthly Planning Center email. Include church and Groups & Classes news and a short leader-equipping article. Use the Christian calendar for Advent and Lent devotional ideas and include formation and ministry orientation at launches. See the [[06 Resources/Leader Development/Groups Ministry Newsletter Content Calendar|Newsletter Content Calendar]] for candidate issue dates and topics.
 - **Clarification — December 16, 2026 (Paul):** the first issue sends Saturday, January 2, 2027 at 8:00 a.m. Mountain Time. Recipient verification, the issue's content review, and any pastoral review remain open (BWR-047). Source: Paul's choice in the December 16 newsletter planning conversation.
-- **Clarification — December 16, 2026 (Paul):** each issue's review deadline is one week before its send date. The January 2 issue carries the spring invitation to Fall 2026 leaders, and no renewal invitations go out before Christmas (see the [[07 Operations/Annual Rhythm/2027/Spring 2027 Leader Pathway Plan|Spring 2027 Leader Pathway Plan]], BWR-050). Source: Paul's message in the December 16 newsletter planning conversation.
+- **Clarification — December 16, 2026 (Paul):** each issue's review deadline is one week before its send date. The January 2 issue carries the spring invitation to Fall 2026 leaders, and no renewal invitations go out before Christmas (see the [[07 Operations/Annual Rhythm/2027/Spring 2027 Leader Pathway Plan|Spring 2027 Leader Pathway Plan]], BWR-050). Source: Paul's message in the December 16 newsletter planning conversation. Paul later reported that this direction was approved by Russ at the December 7 staff meeting; see DEC-097.
 
 ### DEC-094 — Run Club Paused until Spring
 
@@ -1105,6 +1105,39 @@ The open questions below originated in the July 27, 2026 snapshot; their statuse
 - **Owner:** Paul updates the Squarespace directory card and the Church Center group settings, and coordinates the spring decision with Jeremy and Russ.
 - **Implications:** Run Club is not a Fall 2026 offering to join. The [[12 Ministry Website/Groups Page|Groups Page]] records the paused card text, and the [[07 Operations/Annual Rhythm/2026/Fall 2026 Group Profile Cards#6. Run Club|Run Club profile card]] keeps the original text for the relaunch. BWR-048 carries the listing changes and the spring restart question.
 - **Boundary:** Spring 2027 has no set date. Whether Run Club returns for the February 7 Spring Group Launch (DEC-087), and in what form, needs Jeremy's and Russ's direction; this record does not decide it. It supersedes DEC-065 only for Run Club's active status.
+
+### DEC-095 — Fall 2026 Leader Appreciation
+
+- **Decision:** As the Fall 2026 semester wraps up, Golden City Church and the Groups ministry appreciate the group leaders who served this fall.
+- **Status:** Confirmed direction as reported by Paul. Which appreciation steps happen and any spending remain open.
+- **Date and approver:** December 7, 2026. Russ approved at the staff meeting, as Paul reported on December 16, 2026.
+- **Domain:** Leadership
+- **Owner:** Paul coordinates.
+- **Evidence:** Paul's December 16 messages and his report that they record December 7 staff-meeting decisions ([[08 Archive/Decisions/2026-12-07 Staff Meeting Minutes|minutes]]).
+- **Implications:** Use [[05 Leadership/Fall 2026 Leader Appreciation|Fall 2026 Leader Appreciation]]. The in-role steps there (personal thanks, prayer, protected rest, the end-of-season conversation, thanks at the January 30 Collaboration) proceed under this direction and DEC-021.
+- **Boundary:** The optional steps in PRO-034 (gift and amount, Collaboration meal, Sunday thanks, prayer on February 7) are not approved by this record. The spending threshold remains undefined. Nothing here is commissioning (PRO-029).
+
+### DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations
+
+- **Decision:** Prepare launch readiness for the Spring 2027 semester launch on February 7, 2027. Paul connects with each current Fall 2026 leader and asks whether they will continue leading their group in the spring. Paul holds Group Leader Conversations with prospective leaders in January. Planning Center workflows and Groups OS databases and dashboards are prepared to support this work.
+- **Status:** Confirmed direction as reported by Paul. The Planning Center workflow design, the answer-by date, each offering's disposition, and appointments remain open.
+- **Date and approver:** December 7, 2026. Russ approved at the staff meeting, as Paul reported on December 16, 2026.
+- **Domain:** Leadership
+- **Owner:** Paul leads renewal and January conversations and prepares the systems. Russ retains appointment and final readiness.
+- **Evidence:** Paul's December 16 messages and his report that they record December 7 staff-meeting decisions ([[08 Archive/Decisions/2026-12-07 Staff Meeting Minutes|minutes]]).
+- **Implications:** Use the [[07 Operations/Annual Rhythm/2027/Spring 2027 Leader Pathway Plan|Spring 2027 Leader Pathway Plan]] and BWR-050. The plan's Planning Center specs remain proposals for Paul to approve and build. The launch date itself is DEC-087.
+- **Boundary:** A leader's yes, a renewal conversation, a workflow card, or a database row does not appoint anyone or make an offering ready (DEC-021; DEC-027; DEC-042). Leaders sign acknowledgements before serving (DEC-092). Interview records stay in Planning Center or the restricted system.
+
+### DEC-097 — Groups Ministry Newsletter Begins in 2027
+
+- **Decision:** Begin sending the Groups Ministry Newsletter in 2027. The first issue carries the spring invitation to leaders. Each issue's review deadline is one week before its publishing date.
+- **Status:** Confirmed as reported by Paul. Paul confirmed the first send as Saturday, January 2, 2027 at 8:00 a.m. Mountain Time on December 16. Recipient verification and the issue's content review remain open (BWR-047).
+- **Date and approver:** December 7, 2026. Russ approved at the staff meeting, as Paul reported on December 16, 2026.
+- **Domain:** Communication
+- **Owner:** Paul.
+- **Evidence:** Paul's December 16 messages and his report that they record December 7 staff-meeting decisions ([[08 Archive/Decisions/2026-12-07 Staff Meeting Minutes|minutes]]).
+- **Implications:** Implements DEC-093. Use the [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production|production workflow]] and the [[06 Resources/Leader Development/2027-01-02 Groups Ministry Newsletter|January 2 issue]]. The spring invitation in that issue starts the renewal conversations under DEC-096.
+- **Boundary:** Pastoral review of any marked content follows DEC-021. The invitation asks leaders to talk about spring; it does not assign or appoint them.
 
 ## Open Questions
 

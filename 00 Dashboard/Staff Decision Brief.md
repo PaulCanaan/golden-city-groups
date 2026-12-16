@@ -1,5 +1,9 @@
 # Staff Decision Brief
 
+## December 7 Approved Direction
+
+Paul reported on December 16, 2026 that Russ approved three directions at the December 7 staff meeting ([[08 Archive/Decisions/2026-12-07 Staff Meeting Minutes|minutes]]): appreciate Fall 2026 group leaders as the semester closes ([[08 Archive/Decisions/Decision History#DEC-095 — Fall 2026 Leader Appreciation|DEC-095]]); Paul asks current leaders about continuing in spring and holds Group Leader Conversations with prospective leaders in January, with Planning Center workflows and Groups OS views prepared for it ([[08 Archive/Decisions/Decision History#DEC-096 — Spring 2027 Leader Renewal and January Leader Conversations|DEC-096]]); and the newsletter begins in 2027, with the spring invitation in the first issue and each review deadline one week before the send ([[08 Archive/Decisions/Decision History#DEC-097 — Groups Ministry Newsletter Begins in 2027|DEC-097]]). PRO-034's optional appreciation steps remain open.
+
 ## November 23 Approved Direction
 
 Russ approved the January 30 Collaboration and February 7 launch dates (DEC-087), the Fall 2027 Freedom Class leader pilot and future conference conclusion ([[08 Archive/Decisions/Decision History#DEC-088 — Fall 2027 Freedom Class Leader Pilot|DEC-088]]), and the seasonal formation emphases and 16-week Spring 2027 flexibility ([[08 Archive/Decisions/Decision History#DEC-089 — Seasonal Formation and Spring 2027 Flexibility|DEC-089]]). Russ also approved using [[06 Resources/Leader Development/CoJourner|CoJourner]] at the January 30 Collaboration and continuing development for the Groups resources library ([[08 Archive/Decisions/Decision History#DEC-090 — Spring Leader Equipping and CoJourner Resource Development|DEC-090]]). The season plans and BWR-019, BWR-042, BWR-045, and BWR-046 carry the operating details still to settle.
@@ -336,7 +340,7 @@ Fall 2026 leaders still need the minimum transitional role-specific preparation 
 
 ## PRO-034 — Fall 2026 Leader Appreciation
 
-- **Approval status:** Proposed 2026-12-16 by Paul's request; not approved
+- **Approval status:** Proposed 2026-12-16 by Paul's request. The overall direction to appreciate Fall 2026 leaders is approved (DEC-095, December 7). The optional steps below are not approved.
 - **Launch priority:** Important before the February 7 Spring Group Launch; not launch-blocking
 - **Decision needed:** Which of the optional appreciation steps Russ wants, and any spending for them. The ministry's spending threshold is still undefined ([[Open Decisions#Spending and Facility-Commitment Threshold|Open Decisions]]).
 - **Why it matters:** Fall 2026 leaders said yes to a brand-new church. Thanking them well, before asking about spring, is part of [[Loving Leaders|loving leaders]] and of keeping them.
