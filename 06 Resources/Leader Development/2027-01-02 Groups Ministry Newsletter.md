@@ -1,7 +1,8 @@
 # Groups Ministry Newsletter — January 2027
 
 - **Issue month** January 2027
-- **Focus** Thank leaders for the fall, invite groups into January prayer, and prepare leaders for spring.
+- **Focus** Thank leaders for the fall, invite every Fall leader to talk with Paul about leading in the spring, invite groups into January prayer, and prepare leaders for spring.
+- **Review deadline** Saturday, December 26, 2026 (one week before the send)
 - **Planned send** Saturday, January 2, 2027 at 8:00 a.m. Mountain Time (first issue; Paul confirmed the date December 16, 2026)
 - **Status** Draft
 - **Paul's review** [Date and decision when received]
@@ -17,15 +18,15 @@ Public church pages could not be checked from this drafting session, so every ch
 | Event or update | Date and next step, if confirmed | Source and date checked | Detail to confirm with Paul |
 |---|---|---|---|
 | 21 days of prayer and fasting | January. Groups may keep meeting or wait until the spring launch (DEC-080). | DEC-080; Paul's report in the newsletter production notes | Start and end dates, and any church-wide gatherings or guide, from the Sunday announcement or another official source. |
-| Group Leader Collaboration | Saturday, January 30, 2027 (DEC-087). Spring vision and CoJourner equipping (DEC-090). | Calendar event note, checked 2026-12-16 | Time and venue. Leave them out if still open on December 29 and say details will follow. |
+| Group Leader Collaboration | Saturday, January 30, 2027 (DEC-087). Spring vision and CoJourner equipping (DEC-090). | Calendar event note, checked 2026-12-16 | Time and venue. Leave them out if still open at the December 26 review deadline and say details will follow. |
 | Spring Group Launch | Sunday, February 7, 2027 (DEC-087). | Spring 2027 plan, checked 2026-12-16 | None. |
-| Paul's conversations with current leaders about spring | Paul's plan for December and January. | Paul, December 16, 2026 | Paul's wording and timing. Keep the invitation personal; the newsletter only lets leaders know a conversation is coming. |
+| Spring invitation to Fall leaders | This issue carries it (Paul, December 16, 2026). Conversations January 4–13; answers by about January 13 (suggestion). Paul follows up personally the week of January 4. | [[07 Operations/Annual Rhythm/2027/Spring 2027 Leader Pathway Plan\|Spring 2027 Leader Pathway Plan]] | The answer-by date. Continuing still follows acknowledgement and Russ's disposition, so the wording invites a conversation and does not promise a role. |
 | Groups Resources Library | Live at resources.goldencity.church | Resources page note | Whether to point to a specific recap or guide. |
 | Equipping article Scripture | Philippians 1:3–6 | CSB text below needs checking against a CSB source before sending | None. |
 
 ## Email Body
 
-**Subject** Thank you, and a word for January
+**Subject** Thank you, and an invitation for the spring
 
 Hi group leaders,
 
@@ -37,7 +38,10 @@ January is the church's season of prayer and fasting. [Dates and how the church 
 
 **In Groups & Classes**
 
-- **Spring Group Launch is Sunday, February 7.** Over the next few weeks I will be reaching out to each of you personally to talk about the spring: how the fall went, how you are doing, and whether you sense God inviting you to keep leading. There is no pressure in that conversation. I want to hear from you.
+**An invitation for the spring.** Our Spring Group Launch is Sunday, February 7, and I would love to talk with each of you about the season ahead. I want to hear how the fall went, how you are doing, and where you sense God leading you. You might want to keep leading your group, change something about it, serve in a different way, or rest for a season. Every one of those can be a faithful answer, and I want to help you discern it well.
+
+Would you reply to this email and let me know a time in the next couple of weeks for coffee or a call? I will also reach out to each of you personally the week of January 4. If you can, let me know where you are leaning by [answer-by date, about January 13], so we can prepare the spring together.
+
 - **Save Saturday, January 30, for our Group Leader Collaboration.** We will look ahead to the spring together and spend time being equipped as leaders. [Time and place, or "Details are coming soon."]
 - **Resources.** The Weekly Recaps, the leader guides, and other materials are all in the [Groups Resources Library](https://resources.goldencity.church/).
 
@@ -59,6 +63,8 @@ Thank you for leading with me. I'm praying for you.
 
 - [x] Paul confirmed January 2 as the first send (December 16, 2026).
 - [ ] Prayer and fasting dates come from an official source, and nothing is attributed to Russ that he did not say.
+- [ ] The answer-by date for the spring invitation is filled in.
+- [ ] Review is complete by Saturday, December 26.
 - [ ] Collaboration time and venue are confirmed or left as "coming soon."
 - [ ] Philippians 1:3–6 matches the CSB.
 - [ ] The *Current Group Leaders* list is verified, and the email is scheduled for January 2 at 8:00 a.m. in Planning Center.

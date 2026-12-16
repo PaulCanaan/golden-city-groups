@@ -32,24 +32,24 @@ Use the monthly issue nearest each Group Launch. Aim for the first-Saturday issu
 
 ## Production Dates
 
-Working dates from the [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production#Production Timeline|production timeline]]. Under review; adjust for holidays.
+Working dates from the [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production#Production Timeline|production timeline]]. Paul set the review deadline at one week before each send on December 16, 2026: Paul's review and any pastoral review finish by then. The draft and scheduling dates are working targets.
 
-| Send (Sat 8:00 a.m. MT) | Draft ready (Mon) | Paul's review (Thu) | Pastoral review, if needed (Mon) | Scheduled in Planning Center (Wed) |
-|---|---|---|---|---|
-| Jan 2, 2027 | Dec 21 | Dec 29 (holiday shift) | Dec 29 | Dec 30 |
-| Feb 6, 2027 | Jan 25 | Jan 28 | Feb 1 | Feb 3 |
-| Mar 6, 2027 | Feb 22 | Feb 25 | Mar 1 | Mar 3 |
-| Apr 3, 2027 | Mar 22 | Mar 25 | Mar 29 | Mar 31 |
-| May 1, 2027 | Apr 19 | Apr 22 | Apr 26 | Apr 28 |
-| Jun 5, 2027 | May 24 | May 27 | May 31 | Jun 2 |
-| Jul 3, 2027 | Jun 21 | Jun 24 | Jun 28 | Jun 30 |
-| Aug 7, 2027 | Jul 26 | Jul 29 | Aug 2 | Aug 4 |
-| Sep 4, 2027 | Aug 23 | Aug 26 | Aug 30 | Sep 1 |
-| Oct 2, 2027 | Sep 20 | Sep 23 | Sep 27 | Sep 29 |
-| Nov 6, 2027 | Oct 25 | Oct 28 | Nov 1 | Nov 3 |
-| Dec 4, 2027 | Nov 22 | Nov 24 (Thanksgiving shift) | Nov 29 | Dec 1 |
+| Send (Sat 8:00 a.m. MT) | Draft ready (Mon, 12 days before) | **Review deadline (Sat, one week before)** | Scheduled in Planning Center (Wed) |
+|---|---|---|---|
+| Jan 2, 2027 | Dec 21 | Dec 26 (day after Christmas) | Dec 30 |
+| Feb 6, 2027 | Jan 25 | Jan 30 | Feb 3 |
+| Mar 6, 2027 | Feb 22 | Feb 27 | Mar 3 |
+| Apr 3, 2027 | Mar 22 | Mar 27 | Mar 31 |
+| May 1, 2027 | Apr 19 | Apr 24 | Apr 28 |
+| Jun 5, 2027 | May 24 | May 29 | Jun 2 |
+| Jul 3, 2027 | Jun 21 | Jun 26 | Jun 30 |
+| Aug 7, 2027 | Jul 26 | Jul 31 | Aug 4 |
+| Sep 4, 2027 | Aug 23 | Aug 28 | Sep 1 |
+| Oct 2, 2027 | Sep 20 | Sep 25 | Sep 29 |
+| Nov 6, 2027 | Oct 25 | Oct 30 | Nov 3 |
+| Dec 4, 2027 | Nov 22 | Nov 27 (Thanksgiving weekend) | Dec 1 |
 
-The February 6 launch issue depends on what is settled at the January 30 Collaboration, so its draft may need a final pass on February 1.
+The February 6 launch issue depends on what is settled at the January 30 Collaboration, so its draft may need a final pass after the January 30 review deadline, before it is scheduled on February 3.
 
 Seasonal references use the Western Christian calendar. Advent starts November 29 in 2026 and November 28 in 2027. In 2027 Ash Wednesday is February 10 and Easter Sunday is March 28. [2026 Advent calendar](https://www.usccb.org/prayer-worship/liturgical-year/advent) · [2027 liturgical calendar](https://www.usccb.org/resources/2027cal.pdf)
 

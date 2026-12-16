@@ -4,7 +4,7 @@ From [[07 Operations/Annual Rhythm/2027/Spring 2027|Spring 2027]] and [[07 Opera
 
 ## Document Status
 
-**Draft working plan, prepared December 16, 2026 at Paul's request. Nothing here is approved.** Paul asked for a plan to reconnect with Fall 2026 leaders about continuing in the spring, to hold Group Leader Conversations with prospective leaders in January, and to have Planning Center workflows and Groups OS views ready for that work before the February 7, 2027 Spring Group Launch.
+**Draft working plan, prepared December 16, 2026 at Paul's request. Nothing here is approved except the invitation timing:** on December 16 Paul decided the spring invitation to Fall leaders goes out in the January 2 newsletter, not before Christmas. Paul asked for a plan to reconnect with Fall 2026 leaders about continuing in the spring, to hold Group Leader Conversations with prospective leaders in January, and to have Planning Center workflows and Groups OS views ready for that work before the February 7, 2027 Spring Group Launch.
 
 - **Confirmed** dates and requirements are cited to their decision or workflow.
 - *(Suggestion)* marks a planning proposal with no decision behind it.
@@ -80,12 +80,13 @@ Review dates are confirmed (first and third Mondays). Everything else is a plann
 
 | Date | Returning leaders | New leaders | Basis |
 |---|---|---|---|
-| Dec 16–23 | Open a renewal card for each Fall leader. Send the renewal invitation once each group's fall gatherings have ended, before Christmas. | Open a card for each prospect (see Workflow 2). Draft personal invitations. | *(Suggestion)* |
-| **Mon Dec 21** | Review: record the seasonal handoff that December 7 did not record. Count invitations sent. | Decide whether to open a congregational interest window (DEC-091) and when. | Confirmed review date; BWR-045 |
-| Dec 28–Jan 13 | Renewal conversations. Ask for an answer by about January 10. | Send coffee invitations January 4–6. Conversations January 6–15. | *(Suggestion)* |
+| Dec 16–23 | Open a renewal card for each Fall leader. No renewal invitations go out before Christmas. | Open a card for each prospect (see Workflow 2). Draft personal invitations. | Paul, December 16 (invitation timing); otherwise *(Suggestion)* |
+| **Mon Dec 21** | Review: record the seasonal handoff that December 7 did not record. Confirm the renewal cards are open. | Decide whether to open a congregational interest window (DEC-091) and when. | Confirmed review date; BWR-045 |
+| **Sat Jan 2** | The first [[06 Resources/Leader Development/2027-01-02 Groups Ministry Newsletter\|Groups Ministry Newsletter]] thanks every Fall leader and carries the spring invitation to all of them. Follow up personally that week to arrange each conversation, using the [[10 Templates/Communication/Group Leader Communication Library#Season Renewal\|Season Renewal messages]]. | — | Paul, December 16, 2026 |
+| Jan 4–13 | Renewal conversations. Ask for an answer by about January 13. | Send coffee invitations January 4–6. Conversations January 6–15. | *(Suggestion)* |
 | January | Church-wide 21 days of prayer and fasting. Groups may meet or wait (DEC-080). Confirm the church's dates and plan conversations around them. | Same | DEC-080; dates not confirmed |
-| **Mon Jan 4** | Review: counts by outcome. Group details for continuing offerings. | Review: counts invited and conversations scheduled. | Confirmed review date |
-| Jan 4–15 | Continuing leaders sign acknowledgements; confirm spring time, place, and listing text. Planning Center groups updated unlisted or closed until approved. | Paul and Russ make ready-to-lead decisions. Ready leaders sign acknowledgements and complete any church-required screening. | DEC-092; DEC-027; DEC-042 |
+| **Mon Jan 4** | Review: confirm the newsletter sent. Count conversations scheduled and any early answers. | Review: counts invited and conversations scheduled. | Confirmed review date |
+| Jan 11–16 | Continuing leaders sign acknowledgements; confirm spring time, place, and listing text. Planning Center groups updated unlisted or closed until approved. | Paul and Russ make ready-to-lead decisions. Ready leaders sign acknowledgements and complete any church-required screening. | DEC-092; DEC-027; DEC-042 |
 | **Mon Jan 18** | Russ records a launch, develop, or defer disposition for each returning offering and confirms continuing appointments. | Go/no-go for each new offering. | Confirmed review date; DEC-021 |
 | Jan 19–23 | Publish approved listings; test join paths. | Same | Group Launch Readiness |
 | About Sun Jan 24 | Russ promotes the launch. Only cleared offerings are promoted. | Same | DEC-087; date and channel are Russ's |
@@ -112,7 +113,7 @@ This is the **Season Transition** board that [[07 Operations/Workflows/Planning 
 
 | Step | Meaning | Advance when | Expected response *(Suggestion)* |
 |---|---|---|---|
-| **1. Thank and Invite** | The season is closing; the leader has not yet been invited to talk. | A thank-you and renewal invitation has been sent and a conversation is arranged. | 7 days |
+| **1. Thank and Invite** | The season is closing; the leader has not yet been invited to talk. | The leader has received the thank-you and spring invitation (for Spring 2027, the January 2 newsletter) and a conversation is arranged through personal follow-up. | 7 days |
 | **2. Renewal Conversation** | The conversation is arranged or has happened; the leader may be praying about it. | The leader has given an answer. Note the outcome: Continuing, Continuing with changes, Changing role, Resting, or Discerning. | 14 days |
 | **3. Preparing for Next Season** | The leader intends to continue. | Acknowledgements are verified (DEC-092), group details are confirmed, and the leader knows the Collaboration date. | 10 days |
 | **4. Awaiting Pastoral Disposition** | Paul has recommended the leader and offering to Russ. | Russ's disposition and any appointment are recorded in the approved place. Complete the card. | Set by the review date |
@@ -176,7 +177,7 @@ Update at each biweekly review. Counts only.
 
 1. Approve or change Workflow 1 and build it.
 2. Approve the Workflow 2 recommendation (Question 1 in the New Group Readiness Plan) and the settings changes.
-3. Choose the renewal invitation window and answer-by date.
+3. ~~Choose the renewal invitation window~~ Decided December 16: the spring invitation goes to all Fall leaders in the January 2 newsletter, with no invitations before Christmas. Still open: the answer-by date (about January 13 suggested).
 4. Decide whether to open a congregational leader-interest window this season (DEC-091).
 
 **Russ:**
