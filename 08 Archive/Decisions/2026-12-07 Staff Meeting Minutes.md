@@ -2,11 +2,11 @@
 
 ## Filing Record
 
-- **Source:** Paul's report on December 16, 2026 that the decisions he shared that day were made at the December 7 staff meeting, which wrapped up the Fall 2026 semester with leader appreciation and prepared Spring 2027 semester readiness. The decisions themselves are taken from Paul's December 16 messages.
+- **Source:** Items 1–3: Paul's report on December 16, 2026 that the decisions he shared that day were made at the December 7 staff meeting, which wrapped up the Fall 2026 semester with leader appreciation and prepared Spring 2027 semester readiness. The decisions themselves are taken from Paul's December 16 messages. Items 4–5: Paul's later December 16 message describing "other plannings I made with Russ from our last meeting" about Bible Club classes.
 - **Approval:** Paul reports that Russ approved them. This is a filed summary of Paul's report, not a verbatim transcript. Meeting time, attendees beyond Paul and Russ, and any other agenda items are not supplied.
 - **Owner:** Paul, Ministry Director, for implementation.
 - **Status:** Approved direction as reported. Specific options, dates, and amounts not named below remain open.
-- **Decision connections:** DEC-095–097 in the [[00 Dashboard/Decision Log|Decision Log]] and [[08 Archive/Decisions/Decision History|Decision History]].
+- **Decision connections:** DEC-095–099 in the [[00 Dashboard/Decision Log|Decision Log]] and [[08 Archive/Decisions/Decision History|Decision History]].
 - **Review record:** No December 7 Biweekly Ministry Review report exists. This filing records the staff decisions only. It does not record the seasonal handoff, offering dispositions, or queue reconciliation; those carry to the December 21 review.
 
 ## 1 — Close Fall 2026 by Appreciating Group Leaders
@@ -32,3 +32,16 @@ Plan the Groups Ministry Newsletter so that sending begins next year. The first 
 Paul separately confirmed on December 16 that the first issue sends Saturday, January 2, 2027 at 8:00 a.m. Mountain Time (DEC-093 clarification).
 
 **Decision:** DEC-097, implementing DEC-093.
+
+## 4 — Spring 2027 Bible Club Class
+
+Paul opens a new class for the Spring 2027 semester. The class gathers every week to watch *The Chosen* Season 6, and participants read N. T. Wright's book through the week. The class is named after the book. Paul wrote the title as *When God Becomes King*; Wright's book is published as *How God Became King: The Forgotten Story of the Gospels* (2012). Paul confirmed on December 16 that the class is named *How God Became King*.
+
+**Decision:** DEC-098, implementing DEC-089's lighter spring class.
+
+## 5 — Fall 2027 Bible Club Classes
+
+- A new class, *Covenant, Kingdom, and People of God*, led by Paul. Paul first wrote "Fall 2026" and confirmed Fall 2027 on December 16.
+- *Planted.* returns in 2027 as the recurring class (DEC-054). Michael and Sarah are planned to lead it. Paul said this is still being planned, so their leadership is a plan, not an appointment.
+
+**Decision:** DEC-099.

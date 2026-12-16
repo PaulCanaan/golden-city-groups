@@ -16,7 +16,7 @@ Paul reported Russ's approval of the dates and the promotion plan from the Novem
 
 ## Flexible 16-week semester
 
-Russ approved a 16-week planning window for Spring 2027 ([[08 Archive/Decisions/Decision History#DEC-089 — Seasonal Formation and Spring 2027 Flexibility|DEC-089]]). Aim for a lighter, enjoyable class that helps people learn more about Jesus. Watching the latest available season of *The Chosen* together is one option. The calendar can make room for dinner events and adjust the spring break week if needed. Set the actual format, viewing arrangements, and dates through seasonal planning.
+Russ approved a 16-week planning window for Spring 2027 ([[08 Archive/Decisions/Decision History#DEC-089 — Seasonal Formation and Spring 2027 Flexibility|DEC-089]]). Aim for a lighter, enjoyable class that helps people learn more about Jesus. Paul leads the spring class, [[04 Classes/Curriculum/How God Became King|*How God Became King*]]: the class watches *The Chosen* Season 6 together each week and reads N. T. Wright's book through the week ([[08 Archive/Decisions/Decision History#DEC-098 — Spring 2027 Bible Club Class, How God Became King|DEC-098]]). The calendar can make room for dinner events and adjust the spring break week if needed. Set the actual format, viewing arrangements, and dates through seasonal planning.
 
 ## Launch Preparation
 
@@ -34,7 +34,7 @@ Use the [[07 Operations/Workflows/Semester Planning#Close the outgoing season|se
 |---|---|---|
 | City Groups | Paul reported four of six met and two were waiting as of November 20. Counts only. | Paul confirms each group's disposition in the approved system and checks leadership, January plans, and participant follow-up. Russ retains the applicable appointment and readiness decisions (BWR-006–010, BWR-040). |
 | Collectives | Both began and covered Galatians 1. Later delivery, teaching assignments, and remaining dates still need reconciliation. | Paul and the Collective operators settle the remaining calendar and what continues into spring (BWR-008, BWR-029). |
-| Bible Clubs | Planted's curriculum and leader are established. Its actual fall gathering outcome and venue evidence remain open. | Paul supplies the non-sensitive outcome and venue status. Confirm any spring Bible Club separately with Russ under the applicable approval path (BWR-011, BWR-018, BWR-043). |
+| Bible Clubs | Planted's curriculum and leader are established. Its actual fall gathering outcome and venue evidence remain open. | Paul supplies the non-sensitive outcome and venue status. Planted. returns in Fall 2027, not spring (DEC-054; DEC-099). The spring class is *How God Became King* (DEC-098); its readiness follows DEC-021. Confirm any other spring Bible Club separately with Russ under the applicable approval path (BWR-011, BWR-018, BWR-043). |
 
 Before Russ promotes the launch, which is expected ahead of the January 30 Collaboration, confirm what can be announced and test each distinct join and leader-interest route through receipt and follow-up. BWR-045 carries launch coordination, BWR-009 carries participant-system evidence, and BWR-007 and BWR-041 carry the safeguarding decisions. At the January 30 Collaboration share spring vision and equip leaders through CoJourner, drawing on non-sensitive fall observations and the approved agreement. Record time, venue, and agenda when confirmed. Track launch gates on the [[00 Dashboard/Launch Readiness Dashboard|launch readiness checklist]].
 
