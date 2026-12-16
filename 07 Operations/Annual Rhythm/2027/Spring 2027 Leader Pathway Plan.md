@@ -40,7 +40,7 @@ The Inbox is empty. The Staff Decision Brief holds PRO-025 through PRO-032; PRO-
 
 | People workflow | Open cards | Completed | Steps |
 |---|---|---|---|
-| Small Group Leader Application | 2 (1 at Welcome email / call, 1 at Interviewed) | 15 | Welcome email / call → Interviewed → Attended Training → Small Group Launched |
+| Small Group Leader Application | 2 (1 at Welcome email / call, 1 at Interviewed) | 15 (45 more removed) | Welcome email / call → Interviewed → Attended Training → Small Group Launched |
 | Leader Development & Multiplication | 0 | 0 | Invited → In the Pathway → Apprentice Identified → New Group Planned |
 | Find a Small Group | 2 (at Interested in a Group) | 1 | Interested in a Group → Connected to a Group |
 
@@ -138,6 +138,35 @@ Suggested settings changes, for Paul's approval:
 | Set expected response times on Small Group Leader Application: Welcome 5 days, Interviewed 7 days, Attended Training 14 days | Cards show what is waiting during a compressed January. Overdue marking stays off unless Paul turns it on. |
 | Add a card note convention: first line `Spring 2027 · [track letter or "application"]` | Lets Paul filter January's prospects from older cards without a new field. Group ideas are already named by track letter in the New Group Readiness Plan. |
 | Leave the `Lead a Group` form and its routing unchanged | Intake routing is approved (DEC-042) and participant-system changes are Russ's (DEC-032). |
+
+### Building them (connector audit, December 16, 2026)
+
+Paul asked on December 16 to audit what the Planning Center connector can do, then set up workflows for spring launch readiness and a People List of current and future group leaders for the newsletter.
+
+**What the connector can and cannot do.** It reads People workflows, steps, cards, lists, list results, forms, notes, and Groups records. In People it can create only notes and form submissions. It has **no tool to create or edit a workflow, a workflow step, a card, or a list**, so nothing below was built from here and nothing in Planning Center was changed. Paul builds each item in the browser using the steps below; a later session reads the result back and records the IDs here.
+
+**Read-back on December 16.** Small Group Leader Application holds 62 cards: 2 open, 15 completed, 45 removed. Leader Development & Multiplication holds 0. All three Groups workflows sit in the *Groups* category. The *Current Group Leaders* list (5442069) returned 15 people at its December 1 monthly refresh.
+
+#### Build Workflow 1 — Leader Season Renewal
+
+1. In People, open **Workflows** and select **New workflow**.
+2. Name it `Leader Season Renewal`, choose the **Groups** category, and select **Create workflow**.
+3. In the workflow's settings, paste the description from the Workflow 1 table above. Keep Paul as manager and give Russ view access.
+4. On the **Steps** tab, select **Add a step** and create the four steps in order: `Thank and Invite`, `Renewal Conversation`, `Preparing for Next Season`, `Awaiting Pastoral Disposition`. For each, paste its "Advance when" text into the description, keep the action as **Assign to a person** with Paul as assignee, and leave **Mark overdue after** off (the 7, 14, and 10 day targets above are suggestions only).
+5. Leave skip conditions, auto snooze, automatic actions, and list automations off.
+6. Add cards by hand for Fall leaders between December 16 and 23 at **Thank and Invite**. No invitation goes out before the January 2 newsletter (DEC-097).
+
+Planning Center help: [Create a workflow](https://help.planningcenter.com/en/139204-create-a-workflow.html).
+
+Workflow 2 needs no build: it uses Small Group Leader Application as it is. The suggested response times and card-note convention stay proposals until Paul approves changing that workflow.
+
+#### Build the newsletter list
+
+The spec and steps for *Current and Future Group Leaders* are in [[06 Resources/Leader Development/Monthly Groups Ministry Newsletter#Audience List|Monthly Groups Ministry Newsletter]]. *Current Group Leaders* stays unchanged for the January 2 send.
+
+#### After building
+
+Record the new workflow ID and list ID here and in [[07 Operations/Workflows/Planning Center Groups|Planning Center Groups]], with counts only.
 
 ### Not proposed now
 

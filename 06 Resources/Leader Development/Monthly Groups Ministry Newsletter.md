@@ -74,6 +74,21 @@ Use [[07 Operations/Workflows/Monthly Groups Ministry Newsletter Production#Chur
 
 - [[06 Resources/Leader Development/2027-01-02 Groups Ministry Newsletter|2027-01-02 Groups Ministry Newsletter]] — Draft, awaiting Paul's review.
 
+## Audience List
+
+DEC-093 set the audience as current leaders, and the January 2, 2027 issue goes to the Planning Center list *Current Group Leaders* (5442069): leaders of active groups in the City Group, Collective, Unique Groups, and Classes group types, refreshed monthly.
+
+On December 16, 2026 Paul asked for a list of **current and future** group leaders for future issues. Who counts as a future leader is **open** until Paul confirms it; *Newsletter Production* still keeps applicants out of the audience until then. *(Recommendation)* Include people once Paul has had a first conversation with them: a Small Group Leader Application card at Interviewed or later, or a Leader Development & Multiplication card at In the Pathway or later, still open.
+
+Build steps (the Planning Center connector cannot create lists, so Paul builds this in the browser):
+
+1. In People, open **Lists**, open *Current Group Leaders*, and choose **Actions → Duplicate**. Duplicating copies the rules without changing the original.
+2. Rename the copy `Current and Future Group Leaders`.
+3. On **Rules**, add a rule: Workflows, people with an **active** card in *Small Group Leader Application*, at the steps Paul confirms. Add a second rule the same way for *Leader Development & Multiplication*. Planning Center's condition wording may differ slightly; choose the condition for an active card in a workflow at a step.
+4. Set the list to match **any** rule, so current leaders and future leaders both appear. Save and check the count against 15 current leaders plus the open prospect cards.
+5. On **Settings**, turn on auto-refresh (nightly, or at least the week of each send) and set the category to match the other Groups lists. Do not build this as a list of lists: Planning Center warns that a list referencing another list should not auto-refresh.
+6. Use this list for issues after January 2 once Paul confirms the audience. Record its ID here.
+
 ## Before the First Issue
 
 Paul confirmed January 2, 2027 as the first send on December 16, 2026. He reviews the draft and verifies the *Current Group Leaders* audience in Planning Center before scheduling. BWR-047 carries this setup into the existing review.
