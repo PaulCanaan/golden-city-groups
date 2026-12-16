@@ -331,3 +331,27 @@ Fall 2026 leaders still need the minimum transitional role-specific preparation 
 **Direction / revisions:**  
 **Approver:** Russ
 **Date:** 08/05/26
+
+---
+
+## PRO-034 — Fall 2026 Leader Appreciation
+
+- **Approval status:** Proposed 2026-12-16 by Paul's request; not approved
+- **Launch priority:** Important before the February 7 Spring Group Launch; not launch-blocking
+- **Decision needed:** Which of the optional appreciation steps Russ wants, and any spending for them. The ministry's spending threshold is still undefined ([[Open Decisions#Spending and Facility-Commitment Threshold|Open Decisions]]).
+- **Why it matters:** Fall 2026 leaders said yes to a brand-new church. Thanking them well, before asking about spring, is part of [[Loving Leaders|loving leaders]] and of keeping them.
+- **Formation relationship:** Belonging for leaders themselves; gratitude that points to Christ's work rather than group output; honest permission to rest.
+
+The personal card, prayer, protected rest, end-of-season conversation, and thanks at the January 30 Collaboration are within Paul's operational role and need no decision. See [[05 Leadership/Fall 2026 Leader Appreciation|Fall 2026 Leader Appreciation]].
+
+### Direction to record
+
+- [ ] A. Small Christmas gift with each card (estimate about $25 per household, about $225 total); approve amount and budget line
+- [ ] B. Ministry covers the meal at the January 30 Collaboration
+- [ ] C. Russ thanks group leaders publicly on a Sunday (Russ chooses the date and words)
+- [ ] D. Church prays over returning and new leaders on February 7, without treating it as commissioning unless PRO-029 decides that practice
+- [ ] None of the optional steps; Paul proceeds with the in-role plan only
+
+**Direction / revisions:**  
+**Approver:** Russ
+**Date:**

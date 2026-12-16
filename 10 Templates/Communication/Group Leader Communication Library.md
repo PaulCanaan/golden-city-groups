@@ -436,6 +436,20 @@ Golden City Church
 
 Send it personally, one leader or couple at a time, never in the leaders' group chat. Joining another group is an invitation, not a requirement.
 
+### Text — End-of-Season Thanks
+
+- **Stage:** Ongoing support
+- **Channel:** Text
+- **Purpose:** Thank a leader at the close of a season and ask how to pray for them, with no request attached.
+- **Trigger:** The last gatherings of a season, before any conversation about the next season ([[05 Leadership/Fall 2026 Leader Appreciation|Fall 2026 Leader Appreciation]]).
+- **Owner:** Groups Director
+- **Variables:** `[First Name]`, `[Something Specific]`
+- **Status:** Draft; proposed 2026-12-16, not yet used
+
+> Hey [First Name], as this season wraps up I just want to say thank you. You said yes to leading at a brand-new church, and I've seen [Something Specific]. That matters more than you probably know. I'm praying for you and your family this Christmas. Is there anything specific I can be praying for? No need to reply right away. Rest well.
+
+Send it personally, one leader or couple at a time, never in the leaders' group chat. Keep it free of any ask about next season; that comes in its own conversation. Prayer requests that come back stay with the Groups Director and out of this repository.
+
 ## Fall 2026 Recruitment Example
 
 - **Status:** Retained season-specific example; not a reusable workflow template. The July 28, August 11, and August 25 Team Nights have passed. Preserve this wording as implementation history and update dates and context before any future use.
